@@ -1,0 +1,1216 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-06",
+  "coverage_status": "starter_sample_not_exhaustive",
+  "faculty": [
+    {
+      "id": "gwu-0001",
+      "name": "Hernan G Abeledo",
+      "title": "Associate Professor of Engineering and Applied Science",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://bulletin.gwu.edu/faculty/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0002",
+      "name": "Diego Abente Brun",
+      "title": "Professor of Practice of Latin American Hemispheric Studies & International Affairs",
+      "school": "Elliott School of International Affairs",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://bulletin.gwu.edu/faculty/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0003",
+      "name": "Michael B Abramowicz",
+      "title": "Oppenheim Professor of Law; Associate Dean for Strategy and Innovation",
+      "school": "GW Law",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://bulletin.gwu.edu/faculty/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0004",
+      "name": "Lorien Cindy Abroms",
+      "title": "Professor of Prevention and Community Health",
+      "school": "Milken Institute School of Public Health",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://bulletin.gwu.edu/faculty/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0005",
+      "name": "Haedar A Abuirqeba",
+      "title": "Visiting Assistant Professor of Psychology",
+      "school": "Columbian College of Arts and Sciences",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://bulletin.gwu.edu/faculty/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0006",
+      "name": "Ravi S Achrol",
+      "title": "Professor of Marketing; Chair, Department of Marketing",
+      "school": "School of Business",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://business.gwu.edu/faculty-directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0007",
+      "name": "Gina C. Adam",
+      "title": "Associate Professor of Electrical and Computer Engineering",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://ece.engineering.gwu.edu/faculty-directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0008",
+      "name": "William C Adams",
+      "title": "Professor of Public Policy and Public Administration",
+      "school": "Columbian College of Arts and Sciences",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://bulletin.gwu.edu/faculty/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0009",
+      "name": "Johanna R Adashek",
+      "title": "Visiting Associate Professor of Law",
+      "school": "GW Law",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://bulletin.gwu.edu/faculty/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0010",
+      "name": "Sean M Aday",
+      "title": "Associate Professor of Media and Public Affairs and International Affairs",
+      "school": "Columbian College of Arts and Sciences",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://bulletin.gwu.edu/faculty/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0011",
+      "name": "Adam J. Aviv",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0012",
+      "name": "Hyeong-Ah Choi",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0013",
+      "name": "Shi Feng",
+      "title": "Assistant Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0014",
+      "name": "James Hahn",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0015",
+      "name": "Rebecca Hwa",
+      "title": "Professor and Department Chair",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0016",
+      "name": "Sibin Mohan",
+      "title": "Associate Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0017",
+      "name": "Bhagirath Narahari",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0018",
+      "name": "Gabriel Parmer",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0019",
+      "name": "Robert Pless",
+      "title": "Arnold C. Meltzer Endowed Professor of Computer Science",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0020",
+      "name": "Rahul Simha",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0021",
+      "name": "Poorvi Vora",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0022",
+      "name": "Timothy Wood",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0023",
+      "name": "Arkady Yerukhimovich",
+      "title": "Associate Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0024",
+      "name": "Abdou Youssef",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0025",
+      "name": "Jie Zhou",
+      "title": "Assistant Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0026",
+      "name": "Ayah Zirikly",
+      "title": "Assistant Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://faculty.cs.gwu.edu/",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0027",
+      "name": "Mina Attia",
+      "title": "Associate Professor, Counseling and Human Development",
+      "school": "Graduate School of Education and Human Development",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://gsehd.gwu.edu/directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0028",
+      "name": "Scott Beveridge",
+      "title": "Professor, Counseling and Human Development",
+      "school": "Graduate School of Education and Human Development",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://gsehd.gwu.edu/directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0029",
+      "name": "Brian Casemore",
+      "title": "Associate Professor, Curriculum and Pedagogy",
+      "school": "Graduate School of Education and Human Development",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://gsehd.gwu.edu/directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0030",
+      "name": "Jihae Cha",
+      "title": "Assistant Professor, International Education and International Affairs",
+      "school": "Graduate School of Education and Human Development",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://gsehd.gwu.edu/directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0031",
+      "name": "Jaehwa Choi",
+      "title": "Associate Professor, Educational Research",
+      "school": "Graduate School of Education and Human Development",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://gsehd.gwu.edu/directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0032",
+      "name": "Jennifer Clayton",
+      "title": "Professor, Educational Leadership and Administration",
+      "school": "Graduate School of Education and Human Development",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://gsehd.gwu.edu/directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0033",
+      "name": "Michael Corry",
+      "title": "Professor, Educational Technology",
+      "school": "Graduate School of Education and Human Development",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://gsehd.gwu.edu/directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0034",
+      "name": "Maria Cseh",
+      "title": "Professor, Human and Organizational Learning",
+      "school": "Graduate School of Education and Human Development",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://gsehd.gwu.edu/directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0035",
+      "name": "Herman Aguinis",
+      "title": "Avram Tucker Distinguished Scholar & Professor of Management",
+      "school": "School of Business",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://business.gwu.edu/faculty-directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0036",
+      "name": "Senay Agca",
+      "title": "Professor of Finance; Professor of Decision Sciences",
+      "school": "School of Business",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://business.gwu.edu/faculty-directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0037",
+      "name": "Meghana Ayyagari",
+      "title": "Professor of International Business; Professor of International Affairs",
+      "school": "School of Business",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://business.gwu.edu/faculty-directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0038",
+      "name": "Shahrokh Ahmadi",
+      "title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://ece.engineering.gwu.edu/faculty-directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    },
+    {
+      "id": "gwu-0039",
+      "name": "Amir Aslani",
+      "title": "Associate Professor and Associate Department Chair for Undergraduate Studies",
+      "school": "School of Engineering and Applied Science",
+      "department": null,
+      "profile_url": null,
+      "email_public": null,
+      "phone_public": null,
+      "office": null,
+      "education": [],
+      "expertise": [],
+      "publications": [],
+      "companies": [],
+      "opportunities": [],
+      "alma_matters": [],
+      "sources": [
+        {
+          "url": "https://ece.engineering.gwu.edu/faculty-directory",
+          "publisher": "The George Washington University",
+          "retrieved_at": "2026-12-06",
+          "supports": [
+            "name",
+            "title",
+            "school"
+          ]
+        }
+      ],
+      "verification_status": "official_roster",
+      "last_verified": "2026-12-06"
+    }
+  ]
+}
