@@ -1,0 +1,752 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-06",
+  "note": "Department and program index derived from official GW school catalogs. Some entries are academic programs rather than standalone administrative departments; see unit_type and source links.",
+  "schools": [
+    {
+      "name": "Columbian College of Arts and Sciences",
+      "url": "https://columbian.gwu.edu/departments-programs",
+      "published_unit_count": 42
+    },
+    {
+      "name": "School of Engineering and Applied Science",
+      "url": "https://engineering.gwu.edu/faculty-directory",
+      "published_unit_count": 6
+    },
+    {
+      "name": "GW School of Business",
+      "url": "https://business.gwu.edu/faculty-directory",
+      "published_unit_count": 8
+    },
+    {
+      "name": "Graduate School of Education and Human Development",
+      "url": "https://gsehd.gwu.edu/directory",
+      "published_unit_count": 5
+    },
+    {
+      "name": "Elliott School of International Affairs",
+      "url": "https://elliott.gwu.edu/",
+      "published_unit_count": null
+    },
+    {
+      "name": "GW Law",
+      "url": "https://law.gwu.edu/",
+      "published_unit_count": null
+    },
+    {
+      "name": "Milken Institute School of Public Health",
+      "url": "https://publichealth.gwu.edu/",
+      "published_unit_count": null
+    },
+    {
+      "name": "School of Medicine and Health Sciences",
+      "url": "https://smhs.gwu.edu/",
+      "published_unit_count": null
+    },
+    {
+      "name": "School of Nursing",
+      "url": "https://nursing.gwu.edu/",
+      "published_unit_count": null
+    },
+    {
+      "name": "College of Professional Studies",
+      "url": "https://cps.gwu.edu/faculty-directory",
+      "published_unit_count": null
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-001",
+      "name": "Africana Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-002",
+      "name": "American Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-003",
+      "name": "Anatomy & Cell Biology",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-004",
+      "name": "Anthropology",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-005",
+      "name": "Art History",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-006",
+      "name": "Art Therapy",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-007",
+      "name": "Biochemistry & Molecular Medicine",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-008",
+      "name": "Biological Sciences",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-009",
+      "name": "Biomedical Sciences",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-010",
+      "name": "Chemistry",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-011",
+      "name": "Classical Acting",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-012",
+      "name": "Classical & Near Eastern Languages & Civilizations",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-013",
+      "name": "Contemporary Art Practices",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-014",
+      "name": "Corcoran School of the Arts & Design",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-015",
+      "name": "Dance",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-016",
+      "name": "Data Science",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-017",
+      "name": "East Asian Languages & Literatures",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-018",
+      "name": "Economics",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-019",
+      "name": "English",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-020",
+      "name": "English for Academic Purposes",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-021",
+      "name": "Environmental Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-022",
+      "name": "Film Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-023",
+      "name": "Fine Arts",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-024",
+      "name": "Forensic Psychology",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-025",
+      "name": "Forensic Sciences",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-026",
+      "name": "Geography & Environment",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-027",
+      "name": "Geological Sciences",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-028",
+      "name": "Graphic Design",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-029",
+      "name": "History",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-030",
+      "name": "Human Services & Social Justice",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-031",
+      "name": "Interaction Design",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-032",
+      "name": "Interior Architecture",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-033",
+      "name": "Judaic Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-034",
+      "name": "Language Center",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-035",
+      "name": "Linguistics",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-036",
+      "name": "Mathematics",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-037",
+      "name": "Media & Public Affairs",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-038",
+      "name": "Migration & Diaspora Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-039",
+      "name": "Museum Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-040",
+      "name": "Music",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-041",
+      "name": "New Media Photojournalism",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-042",
+      "name": "Organizational Sciences & Communication",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-043",
+      "name": "Peace Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-044",
+      "name": "Philosophy",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-045",
+      "name": "Photojournalism",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-046",
+      "name": "Physics",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-047",
+      "name": "Political Science",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-048",
+      "name": "Professional Psychology",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-049",
+      "name": "Psychological & Brain Sciences",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-050",
+      "name": "Public Policy & Public Administration",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-051",
+      "name": "World Religions",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-052",
+      "name": "Romance, German & Slavic Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-053",
+      "name": "Sociology",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-054",
+      "name": "Speech, Language & Hearing Sciences",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-055",
+      "name": "Statistics",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-056",
+      "name": "Theatre",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-057",
+      "name": "University Writing Program",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-058",
+      "name": "Women's, Gender, & Sexuality Studies",
+      "school": "Columbian College of Arts and Sciences",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://columbian.gwu.edu/departments-programs",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-059",
+      "name": "Biomedical Engineering",
+      "school": "School of Engineering and Applied Science",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://engineering.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-060",
+      "name": "Civil & Environmental Engineering",
+      "school": "School of Engineering and Applied Science",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://engineering.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-061",
+      "name": "Computer Science",
+      "school": "School of Engineering and Applied Science",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://engineering.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-062",
+      "name": "Electrical & Computer Engineering",
+      "school": "School of Engineering and Applied Science",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://engineering.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-063",
+      "name": "Engineering Management & Systems Engineering",
+      "school": "School of Engineering and Applied Science",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://engineering.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-064",
+      "name": "Mechanical & Aerospace Engineering",
+      "school": "School of Engineering and Applied Science",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://engineering.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-065",
+      "name": "Accountancy",
+      "school": "GW School of Business",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://business.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-066",
+      "name": "Decision Sciences",
+      "school": "GW School of Business",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://business.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-067",
+      "name": "Finance",
+      "school": "GW School of Business",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://business.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-068",
+      "name": "Information Systems and Technology Management",
+      "school": "GW School of Business",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://business.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-069",
+      "name": "International Business",
+      "school": "GW School of Business",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://business.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-070",
+      "name": "Management",
+      "school": "GW School of Business",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://business.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-071",
+      "name": "Marketing",
+      "school": "GW School of Business",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://business.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-072",
+      "name": "Strategic Management & Public Policy",
+      "school": "GW School of Business",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://business.gwu.edu/faculty-directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-073",
+      "name": "Counseling & Human Development",
+      "school": "Graduate School of Education and Human Development",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://gsehd.gwu.edu/directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-074",
+      "name": "Curriculum and Pedagogy",
+      "school": "Graduate School of Education and Human Development",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://gsehd.gwu.edu/directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-075",
+      "name": "Educational Leadership",
+      "school": "Graduate School of Education and Human Development",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://gsehd.gwu.edu/directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-076",
+      "name": "Human and Organizational Learning",
+      "school": "Graduate School of Education and Human Development",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://gsehd.gwu.edu/directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    },
+    {
+      "id": "dept-077",
+      "name": "Special Education and Disability Studies",
+      "school": "Graduate School of Education and Human Development",
+      "unit_type": "department_or_academic_program",
+      "faculty_count": null,
+      "faculty_directory_url": "https://gsehd.gwu.edu/directory",
+      "coverage_status": "directory_identified_roster_ingestion_pending"
+    }
+  ]
+}
