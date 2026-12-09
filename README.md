@@ -8,6 +8,10 @@ Expertise · Alma Maters · Publications · Companies · Student Profile · Oppo
 ## Current status
 First working static-site foundation. Included faculty records are a verified starter sample, not yet a complete census of every department. The GW Bulletin faculty listing is the primary roster source; school and department directories enrich profile-level information. Every record stores its source URL and verification status.
 
+## Deployment
+
+GitHub Pages deployment is configured through `.github/workflows/pages.yml`. A push to `main` triggers the deployment workflow; the workflow attempts to enable Pages automatically. If GitHub blocks initial enablement, select **Settings → Pages → Build and deployment → Source: GitHub Actions** once.
+
 ## Run locally
 Open index.html through any static HTTP server. No build step, backend, API key, paid service, or framework is required.
 
