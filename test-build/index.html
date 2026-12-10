@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Experimental GWU faculty professional connections directory with sourced employment, education, credentials, public interests and languages.">
+<title>GW Faculty Professional Connections — Test Build</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html"><span class="seal">GW</span><span>Faculty Knowledge Base</span></a>
+  <a class="backlink" href="../index.html">Main directory ↗</a>
+</header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">EXPERIMENTAL TEST BUILD · 10 DEC 2026</p>
+    <h1>Find shared paths.<br><em>Build meaningful connections.</em></h1>
+    <p>Explore faculty career histories, education, credentials, public-interest work and languages. Search by an alma mater, employer, certification, topic or language—not only by a person's name.</p>
+    <div class="notice"><strong>Research preview:</strong> Professional-profile matches are not identity-verified. Official GW biographies are preferred for institutional facts. Missing information means “not found in collected sources,” not “none.”</div>
+  </section>
+  <section class="metrics" id="metrics" aria-live="polite"></section>
+  <section class="controls" aria-label="Directory search and filters">
+    <label class="search-label" for="q">Search all professional connections</label>
+    <input id="q" type="search" placeholder="Try: Brown University, National Science Foundation, NCC, refugee education, Spanish…" autocomplete="off">
+    <div class="filters">
+      <label>Information type<select id="type"><option value="all">All information</option><option value="employment">Past employment</option><option value="education">Education / alumni</option><option value="credentials">Licenses & certifications</option><option value="interests">Public interests & service</option><option value="languages">Languages</option></select></label>
+      <label>School / alma mater<select id="school"><option value="">All schools and institutions</option></select></label>
+      <label>Language<select id="language"><option value="">All languages</option></select></label>
+      <label>Profile match<select id="confidence"><option value="">All match statuses</option><option value="high">High confidence</option><option value="moderate">Moderate confidence</option><option value="low">Low confidence</option><option value="no_match">No LinkedIn match</option></select></label>
+    </div>
+    <div class="resultbar"><span id="count">Loading records…</span><button id="reset" type="button">Reset filters</button></div>
+  </section>
+  <section id="results" class="results" aria-live="polite"></section>
+  <section class="method">
+    <h2>How to interpret these records</h2>
+    <ul>
+      <li><strong>Official GW biography:</strong> institutional source; facts are attributed to that page.</li>
+      <li><strong>Professional profile match:</strong> public professional-profile data returned by an enrichment provider. Match confidence is displayed; moderate/low matches require review.</li>
+      <li><strong>Public interests & service:</strong> documented research/professional topics and community or professional service. These are not assumed personal causes or political affiliations.</li>
+      <li><strong>Credentials:</strong> only credentials explicitly stated in a collected source are included. Check the issuing body for current validity before relying on a credential.</li>
+      <li><strong>Languages:</strong> only languages explicitly returned in collected public profile data are included. No inference is made from names or backgrounds.</li>
+    </ul>
+    <p><a href="../data/enrichment/faculty-professional-connections-test.json">Open test data (JSON)</a> · <a href="https://github.com/vinaynaidu34-coder/gwu-faculty-knowledge-base">Source repository</a></p>
+  </section>
+</main>
+<footer>Independent academic discovery project · Not an official GW website · Test data snapshot: 2026-12-10</footer>
+<script src="app.js"></script>
+</body></html>
