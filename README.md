@@ -32,3 +32,6 @@ See docs/DATA_MODEL.md, docs/SOURCES.md, and data/faculty.json.
 
 ## Next milestone
 Complete department-by-department roster ingestion from official GW school and department directories, then enrich faculty profiles with publications, education, expertise and affiliations.
+
+
+Deployment trigger check: 2026-12-10.
