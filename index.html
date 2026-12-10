@@ -1,8 +1,59 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore George Washington University faculty, research expertise and opportunities."><title>GW Faculty Knowledge Base</title><link rel="stylesheet" href="styles.css"></head>
-<body><header class="topbar"><a class="back" href="#home">‹ <span>Home</span></a><a class="brand" href="#home">GW Faculty Knowledge Base</a><nav><a href="#directory">Directory</a><a href="#about">About</a></nav><button class="menu" aria-label="Toggle menu">☰</button></header>
-<main id="home"><section class="hero"><div class="hero-copy"><p class="eyebrow">THE GEORGE WASHINGTON UNIVERSITY</p><h1>Discover the people behind the ideas.</h1><p>Explore faculty, research expertise, academic histories, publications and opportunities across GW.</p><a class="primary" href="#directory">Explore faculty</a></div><div class="hero-art"><span>GW</span><small>FOUNDED 1821 · WASHINGTON, D.C.</small></div></section>
-<section class="search-wrap" id="directory"><div><p class="eyebrow">FACULTY DIRECTORY</p><h2>Find your next connection.</h2></div><input id="search" type="search" placeholder="Search faculty, department, school or expertise…" aria-label="Search faculty"><div class="filters"><select id="school"><option value="">All schools</option></select><select id="status"><option value="">All record statuses</option><option value="official_roster">Official roster</option><option value="official_profile">Official profile</option><option value="needs_review">Needs review</option></select><span id="count" aria-live="polite"></span></div><div id="results" class="results"></div></section>
-<section class="department-index" id="departments"><p class="eyebrow">UNIVERSITY-WIDE COVERAGE</p><h2>Browse schools and departments</h2><p class="coverage-note">Department index is being mapped across GW. Faculty counts will populate as each official roster is ingested.</p><div id="department-list" class="department-list"></div></section><section class="modules"><a class="module expertise" href="#directory"><span>EXPERTISE</span><b>Research & disciplines</b></a><a class="module alma" href="#directory"><span>ALMA MATERS</span><b>Academic journeys</b></a><a class="module publications" href="#directory"><span>PUBLICATIONS</span><b>Ideas and discoveries</b></a><a class="module companies" href="#directory"><span>COMPANIES</span><b>Industry connections</b></a><a class="module student" href="#student"><span>STUDENT PROFILE</span><b>Build your academic interests</b></a><a class="module opportunities" href="#opportunities"><span>OPPORTUNITIES</span><b>Where talent meets opportunity</b></a><a class="module portal" href="#about"><span>PROFESSOR PORTAL</span><b>Faculty profiles and collaboration</b></a></section>
-<section class="info-grid" id="student"><article><p class="eyebrow">STUDENT PROFILE</p><h2>Start with your interests.</h2><p>Student profiles are opt-in and user-entered. Future matching will connect declared interests with faculty expertise and published work.</p></article><article id="opportunities"><p class="eyebrow">OPPORTUNITIES</p><h2>Research, mentorship and collaboration.</h2><p>Opportunity listings will link to official GW postings and faculty or department pages. No expired or unverified openings will be represented as active.</p></article></section>
-<section id="about" class="about"><h2>A growing academic knowledge base</h2><p>Built from public university sources. Each profile records its sources and verification status. This is an initial sample; department-by-department coverage is being expanded.</p><p><a href="docs/SOURCES.md">View source registry</a> · <a href="docs/DATA_MODEL.md">Data model</a> · <a href="data/faculty.json">Faculty data (JSON)</a></p></section></main><footer>Independent academic discovery project · Not an official GW website · <span id="updated"></span></footer><script src="app.js"></script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Search GW faculty, research, opportunities and verified academic affiliations.">
+<title>GW Academic Directory</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="#home" aria-label="GW Academic Directory home"><span class="mark">GW</span><span>Academic Directory</span></a>
+  <div class="menu-wrap">
+    <button class="menu-button" id="menu-button" aria-expanded="false" aria-controls="menu-panel" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+    <nav id="menu-panel" class="menu-panel" hidden aria-label="Main navigation">
+      <a href="#opportunities" data-view="opportunities">Opportunities</a>
+      <a href="#faculty" data-view="faculty">Faculty</a>
+      <a href="#research" data-view="research">Research</a>
+      <a href="#endorsements" data-view="endorsements">Endorsements</a>
+    </nav>
+  </div>
+</header>
+<main id="home">
+  <section class="landing">
+    <p class="eyebrow">THE GEORGE WASHINGTON UNIVERSITY</p>
+    <h1>Find the people, ideas<br>and pathways behind GW.</h1>
+    <p class="intro">One searchable directory for faculty, research, opportunities and professional connections.</p>
+    <form id="global-form" class="global-search"><label class="sr-only" for="global-search">Search the entire directory</label><input id="global-search" type="search" placeholder="Search the entire directory…" autocomplete="off"><button type="submit" aria-label="Search">Search</button></form>
+    <div class="quick-links"><a href="#opportunities">Opportunities</a><a href="#faculty">Faculty</a><a href="#research">Research</a><a href="#endorsements">Endorsements</a></div>
+  </section>
+  <section id="global-results" class="global-results" hidden aria-live="polite"><div class="section-heading"><div><p class="eyebrow">DIRECTORY SEARCH</p><h2>Search results</h2></div><button class="text-button" id="clear-global">Clear search</button></div><div id="global-list" class="result-list"></div></section>
+
+  <section class="directory-section" id="opportunities" data-section="opportunities">
+    <div class="section-heading"><div><p class="eyebrow">DISCOVER WHAT'S POSSIBLE</p><h2>Opportunities</h2><p>Find openings, programs and collaboration opportunities connected to GW schools, faculty and external partners.</p></div></div>
+    <div class="search-bar"><label class="sr-only" for="opportunity-search">Search opportunities</label><input id="opportunity-search" type="search" placeholder="Search internships, research roles, grants, programs, organizations…"></div>
+    <div class="section-meta" id="opportunity-count"></div><div id="opportunity-list" class="result-list"></div>
+  </section>
+
+  <section class="directory-section muted-section" id="faculty" data-section="faculty">
+    <div class="section-heading"><div><p class="eyebrow">PEOPLE ACROSS GW</p><h2>Faculty</h2><p>Search faculty university-wide, then narrow results by school, academic unit and subject.</p></div></div>
+    <div class="search-bar"><label class="sr-only" for="faculty-search">Search faculty</label><input id="faculty-search" type="search" placeholder="Search names, expertise, subjects, departments…"></div>
+    <div class="filter-row"><label>School<select id="faculty-school"><option value="">All schools</option></select></label><label>Department / sub-school<select id="faculty-department"><option value="">All departments</option></select></label><label>Subject<select id="faculty-subject"><option value="">All subjects</option></select></label></div>
+    <div class="section-meta" id="faculty-count"></div><div id="faculty-list" class="result-list cards"></div>
+  </section>
+
+  <section class="directory-section" id="research" data-section="research">
+    <div class="section-heading"><div><p class="eyebrow">IDEAS, DISCOVERIES & SCHOLARSHIP</p><h2>Research</h2><p>Search topics, publications and projects. Each result should connect the research to the faculty and academic units working on it.</p></div></div>
+    <div class="search-bar"><label class="sr-only" for="research-search">Search research</label><input id="research-search" type="search" placeholder="Search research topics, publications, methods, keywords…"></div>
+    <div class="section-meta" id="research-count"></div><div id="research-list" class="result-list"></div>
+  </section>
+
+  <section class="directory-section muted-section" id="endorsements" data-section="endorsements">
+    <div class="section-heading"><div><p class="eyebrow">AFFILIATIONS & EXPERIENCE</p><h2>Endorsements</h2><p>Explore documented faculty relationships with universities, companies and organizations through research, talks, conferences, teaching or direct professional work. These are evidence-based affiliations, not personal endorsements.</p></div></div>
+    <div class="search-bar"><label class="sr-only" for="endorsement-search">Search affiliations</label><input id="endorsement-search" type="search" placeholder="Search a school, company, organization, professor or relationship…"></div>
+    <div class="section-meta" id="endorsement-count"></div><div id="endorsement-list" class="result-list"></div>
+  </section>
+  <section class="method-note"><strong>Evidence standard</strong><p>Records are linked to their sources and should distinguish current from historical relationships, direct employment from research or event participation, and verified facts from items awaiting review. Empty categories mean data has not yet been ingested; they do not mean no relationship exists.</p><a href="docs/DATA_MODEL.md">View the database structure</a> · <a href="docs/SOURCES.md">Source registry</a></section>
+</main>
+<footer>Independent academic discovery project · Not an official GW website · <span id="updated"></span></footer>
+<script src="app.js"></script>
+</body></html>
