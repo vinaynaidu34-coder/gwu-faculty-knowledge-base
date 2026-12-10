@@ -30,6 +30,12 @@ See docs/DATA_MODEL.md, docs/SOURCES.md, and data/faculty.json.
 - Mark unknown values null; never fabricate degrees, publications, employers or expertise.
 - Respect source terms, robots rules, copyright and rate limits. Store bibliographic metadata and links, not full copyrighted article text.
 
+## Experimental professional-connections test build
+
+The latest test build is available at [`/test-build/`](test-build/). It adds searchable career history, education/alma-mater connections, explicitly documented licenses and certifications, publicly documented interests/service, and languages across the 39-record starter dataset. Official GW biographies are used as the preferred source; LinkedIn-derived matches remain confidence-labelled candidates. This test build is separate from the production directory and does not overwrite `data/faculty.json`.
+
+Test dataset: [`data/enrichment/faculty-professional-connections-test.json`](data/enrichment/faculty-professional-connections-test.json). Methodology: [`docs/PROFESSIONAL_CONNECTIONS_TEST.md`](docs/PROFESSIONAL_CONNECTIONS_TEST.md).
+
 ## Next milestone
 Complete department-by-department roster ingestion from official GW school and department directories, then enrich faculty profiles with publications, education, expertise and affiliations.
 
