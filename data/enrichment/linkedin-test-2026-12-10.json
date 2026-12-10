@@ -1,0 +1,2693 @@
+{
+  "dataset": "GWU faculty starter dataset",
+  "dataset_commit": "17629cbea936f131861548608bf12775f3d10eca",
+  "generated_at": "2026-12-10",
+  "run_type": "non-destructive enrichment test",
+  "scope": {
+    "faculty_records": 39,
+    "records_processed": 39,
+    "match_count": 31,
+    "no_match_count": 8
+  },
+  "field_notes": {
+    "past_employment": "Historical roles only; contribution text retained only where the profile provider supplied a description.",
+    "education": "School names retained for alma-mater search; degree and field included when available.",
+    "licenses": "Provider profile response did not expose a standardized licenses/certifications field in this test; empty arrays mean not returned, not none.",
+    "causes": "Provider profile response did not expose a standardized causes field in this test; empty arrays mean not returned, not none.",
+    "languages": "Only languages explicitly returned by the profile provider are included.",
+    "verification": "Profile matches are candidate matches, not verified identity; review moderate-confidence matches against official GW bios or public CVs before publication."
+  },
+  "records": [
+    {
+      "faculty_id": "gwu-0001",
+      "name": "Hernan G Abeledo",
+      "match_status": "no_match",
+      "match_confidence": null,
+      "linkedin_url": null,
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": null
+    },
+    {
+      "faculty_id": "gwu-0002",
+      "name": "Diego Abente Brun",
+      "matched_profile_name": "Diego Abente-Brun",
+      "match_status": "matched",
+      "match_confidence": "moderate",
+      "match_type": "fuzzy",
+      "linkedin_url": "https://www.linkedin.com/in/diego-abente-brun-397b204b",
+      "past_employment": [
+        {
+          "company": "International Organizations, Think Tanks, and Ngos",
+          "title": "Senior Specialist in International Development Democracy and Governance",
+          "major_contribution": null,
+          "start_date": "2019-01",
+          "end_date": "2019-07"
+        },
+        {
+          "company": "Organización De Los Estados Americanos",
+          "title": "Asesor",
+          "major_contribution": "Provides Editorial Support for the Preparation of Reports and Speeches on the Current Economic, Social and Political Trends and Developments in the Hemisphere. Actively Contributes to Preparing a Comprehensive Review and Strategy for National Offices.",
+          "start_date": "2014-08",
+          "end_date": "2018-12"
+        },
+        {
+          "company": "Organization of American States",
+          "title": "Asesor",
+          "major_contribution": "Provides Editorial Support for the Preparation of Reports and Speeches on the Current Economic, Social and Political Trends and Developments in the hemisphere.actively Contributes to Preparing a Comprehensive Review and Strategy for National Offices.",
+          "start_date": "2014-08",
+          "end_date": "2018-12"
+        },
+        {
+          "company": "Organización De Los Estados Americanos",
+          "title": "Resident Representative",
+          "major_contribution": "* Led an Office in Charge of Analyzing and Reporting Political, Social, and Economic Trends and Developments and Interacting With Government Officials, Political Figures, and Civil Society Organizations * Assessed and Monitored the Execution of Small Cooperation Programs in Conjunction With Hq * Achieved Strategic Alliances for Development, Especially With the Indigenous Population * Promoted the Organization in the Host Country.",
+          "start_date": "2014-08",
+          "end_date": "2017-08"
+        },
+        {
+          "company": "Organization of American States",
+          "title": "Resident Representative",
+          "major_contribution": "Led an Office in Charge of Analyzing and Reporting Political, Social, and Economic Trends and Developments and Interacting With Government Officials, Political Figures, and Civil Society Organizations;assessed and Monitored the Execution of Small Cooperation Programs in Conjunction With Hq;achieved Strategic Alliances for Development, Especially With the Indigenous Population;promoted the Organization in the Host Country.",
+          "start_date": "2014-08",
+          "end_date": "2017-08"
+        },
+        {
+          "company": "Institute of Development Studies/Essex/Soluciones Prácticas",
+          "title": "Senior Consultant",
+          "major_contribution": "As an Ids/Soluciones Prácticas Consultant I Worked on the Development of a Policy Engagement and Communication Strategy. Program Funded by Idrc's (Canadian International Development Agency) Think Tank Initiative.",
+          "start_date": "2013-08",
+          "end_date": "2014-07"
+        },
+        {
+          "company": "Finance Ministry of Paraguay",
+          "title": "Senior Consultant",
+          "major_contribution": "Prepared Draft Legislation for a Fiscal Responsibility Law in Paraguay (Passed by Congress).",
+          "start_date": "2013-03",
+          "end_date": "2013-07"
+        },
+        {
+          "company": "Academia",
+          "title": "Senior Researcher",
+          "major_contribution": "Edited a Book on Clientelism and Social Policies Comparing the Experiences of Latin America, Asia, and Africa. Edited a Book on the Foreign Policy of Brazil and Its Impact on Brazilian-Paraguayan Relations.",
+          "start_date": "2012-05",
+          "end_date": "2013-03"
+        },
+        {
+          "company": "Inter-American Development Bank",
+          "title": "Senior Consultant",
+          "major_contribution": "“Budget by Results: Implications for Vertical and Horizontal Accountability” Budget by Results Program Tailored to Meet the Needs of the Budget Committees of the Legislatures of Latin American Countries. Developed a Baseline Survey, Processed the Results, Elaborated the Conclusions and Participated in Training Seminars.",
+          "start_date": "2012-01",
+          "end_date": "2012-04"
+        },
+        {
+          "company": "National Endowment for Democracy",
+          "title": "Deputy Director",
+          "major_contribution": "Organized Working Lunches on Diverse Issues of Relevance for Democracy Promotion and Consolidation. Supervised the Elaboration and Distribution of Two Quarterly Newsletters, One on Comparative Democratization and the Other on the Challenges Facing Think Tanks Working on Democracy Promotion. As Executive Director of the Network of Democracy Research Institutes (Ndri), Secured Funds From the United Nations Democracy Fund, the Ford Foundation, the Center for Democracy, Development and the Rule of Law (Stanford University), the Taiwan Foundation and the Korea Foundation to Organize Three International Conferences for Civil Society Organizations Members of the Ndri: Poverty, Inequality and Democracy (Bratislava, Slovakia); Clientelism, Social Policies and the Quality of Democracy (Quito, Ecuador); And Translating Research Into Policy (Seoul, Korea).",
+          "start_date": "2007-08",
+          "end_date": "2011-12"
+        },
+        {
+          "company": "Kellogg Institute - University of Notre Dame",
+          "title": "Fellow",
+          "major_contribution": null,
+          "start_date": "2006-08",
+          "end_date": "2006-12"
+        },
+        {
+          "company": "Centro De Analisis Y Difusion De La Economia Paraguaya",
+          "title": "Senior Researcher",
+          "major_contribution": null,
+          "start_date": "2005-06",
+          "end_date": "2006-08"
+        },
+        {
+          "company": "Ministerio De Economía Y Finanzas - Paraguay",
+          "title": "Senior Political Advisor",
+          "major_contribution": null,
+          "start_date": "2003-05",
+          "end_date": "2005-06"
+        },
+        {
+          "company": "Ministerio De Hacienda - Paraguay",
+          "title": "Senior Political Adviser",
+          "major_contribution": null,
+          "start_date": "2003-05",
+          "end_date": "2005-06"
+        }
+      ],
+      "education": [
+        {
+          "school": "The University of New Mexico",
+          "degree": "Doctor of Philosophy (ph.d.)",
+          "field_of_study": "Political Science and Government",
+          "start_date": "1980",
+          "end_date": "1984"
+        },
+        {
+          "school": "Ohio University",
+          "degree": "m.A.",
+          "field_of_study": "International Relations/Comparative Politics",
+          "start_date": "1979",
+          "end_date": "1980"
+        },
+        {
+          "school": "Catholic University of Asuncion",
+          "degree": "Licenciatura",
+          "field_of_study": "Sociology",
+          "start_date": "1973",
+          "end_date": "1979"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [
+        {
+          "language": "English",
+          "proficiency": "fluent"
+        },
+        {
+          "language": "French",
+          "proficiency": "native"
+        },
+        {
+          "language": "Spanish",
+          "proficiency": "native"
+        }
+      ],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "fuzzy",
+          "match_confidence": "moderate"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0003",
+      "name": "Michael B Abramowicz",
+      "matched_profile_name": "Michael Abramowicz",
+      "match_status": "matched",
+      "match_confidence": "moderate",
+      "match_type": "fuzzy",
+      "linkedin_url": "https://www.linkedin.com/in/michael-abramowicz-b97024207",
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "fuzzy",
+          "match_confidence": "moderate"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0004",
+      "name": "Lorien Cindy Abroms",
+      "matched_profile_name": "Lorien Abroms",
+      "match_status": "matched",
+      "match_confidence": "moderate",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/lorien-abroms-bb86b45",
+      "past_employment": [],
+      "education": [
+        {
+          "school": "Harvard t.h. Chan School of Public Health",
+          "degree": null,
+          "field_of_study": null,
+          "start_date": "1997",
+          "end_date": "2002"
+        },
+        {
+          "school": "Brown University",
+          "degree": null,
+          "field_of_study": null,
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "moderate"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0005",
+      "name": "Haedar A Abuirqeba",
+      "matched_profile_name": "Haedar Abuirqeba",
+      "match_status": "matched",
+      "match_confidence": "moderate",
+      "match_type": "fuzzy",
+      "linkedin_url": "https://www.linkedin.com/in/haedarabuirqeba",
+      "past_employment": [
+        {
+          "company": "De Gruyter Brill",
+          "title": "Assistant Editor Journal of Heterocyclic Communications",
+          "major_contribution": "Review and Edit Submitted Works to Be Published in the Scientific Journal Called Heterocyclic Communications (Heterocycli Comm). Actively Involved in the Work of the Journal, Providing Help in the Peer-Review Process. Select and Invite Qualified, Independent and Experienced Reviewers to Review Manuscripts That Are Related to Scientific Interest. Once Reviews Are Completed, Make an Initial Decision on a Manuscript and Send Recommendations to Managing Editor.",
+          "start_date": "2020-04",
+          "end_date": "2024-04"
+        },
+        {
+          "company": "George Washington University",
+          "title": "Adjunct Faculty",
+          "major_contribution": "Professorial Lecturer of Biological Psychology (Psyc2015) at the Department of Psychological & Brain Sciences-Spring 2023 (In-Person)",
+          "start_date": "2022-12",
+          "end_date": "2023-07"
+        },
+        {
+          "company": "Howard University",
+          "title": "Adjunct Lecturer",
+          "major_contribution": "Instructor-Immunology Lecture and Lab-Fall 2022 Instructor-Cell Biology Lecture and Lab-Spring 2023",
+          "start_date": "2022-08",
+          "end_date": "2023-07"
+        },
+        {
+          "company": "The Catholic University of America",
+          "title": "Adjunct Faculty of Biology",
+          "major_contribution": "* Instructor for General Microbiology Lecture and Lab: Fall 2020 (Virtual), Fall 2021 & 2022 (In-Person) * Instructor for 2nd Semester General Biology Lecture (Mechanisms of Life Ii): Spring 2021 (Hybrid), Spring 2022 & 2023 (In-Person) * Instructor for Gene Organization and Expression (Upper Level Biology Course): Spring 2022 (In-Person)",
+          "start_date": "2020-07",
+          "end_date": "2023-07"
+        },
+        {
+          "company": "Laguardia Community College",
+          "title": "Adjunct Assistant Professor of Biology",
+          "major_contribution": "Instructor for Accelerated Summer Semester 2017 (6 Week Course); Both Lab and Lecture -Instructor for Microbiology Lecture and Lab (In-Person): Fall 2017 & Fall 2018 -Instructor for General Microbiology Lecture: Fall 2021 Session I (Virtual), Spring 2022 Session I (Virtual) Highly Versed in the Material With Previous Teaching Experience, Educational Pedigree in Teaching Biology and Upper Level Science Courses Both Independently and During Graduate Career.",
+          "start_date": "2017-06",
+          "end_date": "2022-05"
+        },
+        {
+          "company": "Weill Cornell Medicine",
+          "title": "Division Laboratory Manager & Safety Coordinator",
+          "major_contribution": null,
+          "start_date": "2017-06",
+          "end_date": "2020-07"
+        },
+        {
+          "company": "Weill Cornell Graduate School of Medical Sciences",
+          "title": "Course Instructor",
+          "major_contribution": "Cellular and Molecular Biology: Review of Essential Cellular and Molecular Processes Aimed at Graduate Students. Topics Include Cellular Structure and Function, Genetics and Genomics, Transcriptomics, Proteins and Proteomics, Post-Translational Regulation, and Cell Signaling. The Course Will Have a Special Focus on Experimental Techniques and Data Quantification, Including Methods Pertaining to Computational Biology. Methodologies and Quantification Include: Microscopies, Pcr, Blots, Antibodies, Immunoprecipitation, Fluorescence, Mass Spectroscopy, and Flow Cytometry. The Course Will Also Cover Latest Genetic Engineering Techniques and Showcase Visualization of 3d Protein Structures.",
+          "start_date": "2019-06",
+          "end_date": "2020-06"
+        },
+        {
+          "company": "Nyu Langone Health",
+          "title": "Associate Research Scientist",
+          "major_contribution": "Focusing on My Scientific Background of Autoimmunity and Cardiology Research. Specifically Studying Neonatal Lupus and Congenital Heart Block.",
+          "start_date": "2016-09",
+          "end_date": "2017-05"
+        },
+        {
+          "company": "Icahn School of Medicine at Mount Sinai",
+          "title": "Senior Associate Researcher & Lab Manager",
+          "major_contribution": "Studying Type I Diabetes, the Immune Response and T Cell Biology (Mostly Cd8 Memory). Working to Optimize and Quality Control Human Islet Staining and Monoclonal Antibodies, Transitioning to Use With Cytof Technology. Engineering Vectors With Human Chemokines, Overexpression and Identification for Mab Verification and Qc Using Flow Cytometry; Potential Use, Technical Specification and Transition to Cytof Work; Currently, Antibody Prep for Metal Conjugation via Fluidigm Maxpar Kits, Making Cytof Ready Antibodies and Panel Design for Sample Analysis. Managing the Day to Day Duties of an Immunology Lab That's Part of Domi (Diabetes, Obesity and Metabolism Institute) at the Icahn School of Medicine, Including Administrative Duties. Facilitating Research for PhD Student, Postdoc and Md Research Fellow in Lab and Aiding in Troubleshooting of Their Projects.",
+          "start_date": "2014-07",
+          "end_date": "2016-05"
+        },
+        {
+          "company": "Washington University in St. Louis",
+          "title": "Post-Doctoral Fellow",
+          "major_contribution": "Study of Lysosomal Biogenesis and Mitochondrial Integrity as It Relates to Autophagy. The Trigger of Autophagy Driven Genes via Transcription Activators and Repressors by Various Stresses Ie Stress Response (Ros, Ischemia/Reperfusion, Fed/Starvation, Etc). Tfeb Transcription Activator and Relationship to Autophagy, Zkscan3 and Max as Repressor Counterparts to Tfeb, Change in Localization and Gene Expression of a Wide Variety of Genes Effecting a Broad Array of Signaling Pathways and Proteins With a Plethora of Functions.",
+          "start_date": "2013-09",
+          "end_date": "2014-06"
+        },
+        {
+          "company": "Saint Louis University",
+          "title": "Graduate Teaching and Research Assistant",
+          "major_contribution": "I Have Been Both a Graduate Teaching Assistant and Graduate Research Assistant (Currently). I Was a Graduate Teaching Assistant for the First Three and a Half Years of My Graduate Career, Teaching Four Semesters of Advanced Microbiology Lab, Along With Embryology Lab, Cell Structure and Function Lab, Along With Developmental Biology Lab. Along With My Teaching Experience, I'v Also Taken on the Duties of Lab Research Coordinator of My Project Directly Under My Pi, the Pfoxc Retroplasmid Project (Which Is the Topic of My Dissertation Research).",
+          "start_date": "2008-07",
+          "end_date": "2013-06"
+        }
+      ],
+      "education": [
+        {
+          "school": "Saint Louis University",
+          "degree": "Doctor of Philosophy",
+          "field_of_study": "Biology",
+          "start_date": "2008",
+          "end_date": "2013"
+        },
+        {
+          "school": "Saint Louis University",
+          "degree": "Bachelor of Arts",
+          "field_of_study": "Biology",
+          "start_date": "2004",
+          "end_date": "2008"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [
+        {
+          "language": "Arabic",
+          "proficiency": null
+        },
+        {
+          "language": "English",
+          "proficiency": null
+        }
+      ],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "fuzzy",
+          "match_confidence": "moderate"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0006",
+      "name": "Ravi S Achrol",
+      "matched_profile_name": "Ravi Singh Achrol",
+      "match_status": "matched",
+      "match_confidence": "low",
+      "match_type": "fuzzy",
+      "linkedin_url": "https://www.linkedin.com/in/ravi-achrol-b2049718",
+      "past_employment": [],
+      "education": [
+        {
+          "school": "The George Washington University",
+          "degree": "Masters",
+          "field_of_study": null,
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "fuzzy",
+          "match_confidence": "low"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0007",
+      "name": "Gina C. Adam",
+      "matched_profile_name": "Gina Adam",
+      "match_status": "matched",
+      "match_confidence": "moderate",
+      "match_type": "fuzzy",
+      "linkedin_url": "https://www.linkedin.com/in/ginaadam",
+      "past_employment": [
+        {
+          "company": "The George Washington University",
+          "title": "Assistant Professor",
+          "major_contribution": null,
+          "start_date": "2018-11",
+          "end_date": "2024-08"
+        },
+        {
+          "company": "National Institute for Research and Development in Microelectronics",
+          "title": "Marie Curie Postdoctoral Fellow",
+          "major_contribution": "- Design and Fabrication of Nanoscale Mems Relays- Technical Support for Cleanroom Facilities",
+          "start_date": "2016-04",
+          "end_date": "2018-09"
+        },
+        {
+          "company": "Novel Electronic Devices and Architectures Laboratory",
+          "title": "Graduate Student Researcher",
+          "major_contribution": "- Focusing on the Design and Fabrication of Memristive Devices- Gathered Extensive Experience in Cleanroom Facilities Utilizing a Variety of Fabrication Tools (Optical/E-Beam Lithography, Oxide and Metal Deposition, Etching) and Characterization Equipment (Afm, Sem, Xps, Ellipsometry)",
+          "start_date": "2010-10",
+          "end_date": "2015-12"
+        },
+        {
+          "company": "The National Academies of Sciences, Engineering, and Medicine",
+          "title": "Mirzayan Science & Technology Policy Fellow",
+          "major_contribution": "- Working at the National Academy of Engineering on a Project Related to Manufacturing, Design and Innovation.",
+          "start_date": "2012-08",
+          "end_date": "2012-11"
+        },
+        {
+          "company": "Ad Astra Association of Romanian Researchers",
+          "title": "Research Collaborator",
+          "major_contribution": "- Participated in the Project \"The White Book of the Romanian Research\", Which Attempted to Rank Romanian Institutions Based on Their Scientific Publication Portfolio and to Measure the International Visibility of the Romanian Research.- Improved the Cataloging System of the Project, and Added Functionality Through PHP Programming.",
+          "start_date": "2010-07",
+          "end_date": "2010-09"
+        },
+        {
+          "company": "Romanian Ministry of Education, Research, Youth and Sports",
+          "title": "Intern",
+          "major_contribution": "- Analyzed the Record Management in the Ministry and the Legal Ramifications of the System- Helped the Employees at the Department of Higher Education in Their Daily Work",
+          "start_date": "2010-04",
+          "end_date": "2010-05"
+        }
+      ],
+      "education": [
+        {
+          "school": "Uc Santa Barbara",
+          "degree": "Master of Arts (Ma)",
+          "field_of_study": "Teaching and Learning",
+          "start_date": "2011",
+          "end_date": "2015"
+        },
+        {
+          "school": "Uc Santa Barbara",
+          "degree": "Doctor of Philosophy (ph.d.)",
+          "field_of_study": "Electrical and Computer Engineering",
+          "start_date": "2010",
+          "end_date": "2015"
+        },
+        {
+          "school": "The Academy of Economic Studies, Bucharest",
+          "degree": "Bachelor of Arts (b.a.)",
+          "field_of_study": "Double Degree in Public Management and Business Administration",
+          "start_date": "2006",
+          "end_date": "2010"
+        },
+        {
+          "school": "University \"Politehnica\" of Bucharest",
+          "degree": "Bachelor of Engineering (b.eng.)",
+          "field_of_study": "Electrical and Electronics Engineering",
+          "start_date": "2006",
+          "end_date": "2010"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [
+        {
+          "language": "English",
+          "proficiency": "fluent"
+        },
+        {
+          "language": "French",
+          "proficiency": "intermediate"
+        },
+        {
+          "language": "German",
+          "proficiency": "professional"
+        },
+        {
+          "language": "Hindi",
+          "proficiency": "basic"
+        },
+        {
+          "language": "Romanian",
+          "proficiency": "native"
+        },
+        {
+          "language": "Spanish",
+          "proficiency": "intermediate"
+        }
+      ],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "fuzzy",
+          "match_confidence": "moderate"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0008",
+      "name": "William C Adams",
+      "match_status": "no_match",
+      "match_confidence": null,
+      "linkedin_url": null,
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": null
+    },
+    {
+      "faculty_id": "gwu-0009",
+      "name": "Johanna R Adashek",
+      "matched_profile_name": "Johanna Adashek",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/johanna-adashek-539ab3194",
+      "past_employment": [
+        {
+          "company": "The George Washington University Law School",
+          "title": "Visiting Associate Professor and Environmental Law Fellow",
+          "major_contribution": "As a Member of the Environmental and Energy Law Program at Gw Law, I Teach; Research; And Plan Events, Conferences, and Symposia. I Am Currently Co-Teaching a Multi-Disciplinary Course to the Gw Undergraduate School Centered on the Un Sustainable Development Goals.",
+          "start_date": "2022-07",
+          "end_date": "2023-12"
+        },
+        {
+          "company": "Maryland Public Interest Law Project",
+          "title": "Co President",
+          "major_contribution": "Our Goal Is to Raise Money for Grants to Fund Students Who Devote Their Summers to Unpaid Legal Positions With Non-Profit Legal Agencies Serving the Underserved and Underrepresented Members of Our Community. In 2019, Mpilp Provided a Total of $88,760 in Summer Grants to 23 Maryland Law Students Who Completed Over 9,200 Hours of Public Interest Legal Work.",
+          "start_date": "2020-06",
+          "end_date": "2022-06"
+        },
+        {
+          "company": "Maryland Journal of International Law",
+          "title": "Senior Editor",
+          "major_contribution": null,
+          "start_date": "2020-07",
+          "end_date": "2022-05"
+        },
+        {
+          "company": "Us Environmental Protection Agency",
+          "title": "Honors Law Clerk",
+          "major_contribution": "Researched Various Matters, Such As: Potential Injunctive Relief Remedies, Fugitive Emissions, and Matters Relating to the Clean Air Act, Especially New Source Review. Wrote Model Consent Decree Language for Environmental Mitigation Projects, Specifically in Renewable Energy Projects. Drafted Briefing Memos, Transmittal Letters, a Notice of Determination for a Self-Disclosed Audit. I Also Participated in Environmental Justice Workgroups and Created Suggestions for Projects That Would Promote Environmental Justice Within the Epa and Its Enforcement of Environmental Laws.",
+          "start_date": "2021-06",
+          "end_date": "2021-11"
+        },
+        {
+          "company": "Department of Justice",
+          "title": "Legal Intern",
+          "major_contribution": "Interned at the Department of Justice's u.s. Attorney's Office in Dc in the Homicide Section. Assisted the Department by Drafting Comprehensive Research Memos and Reviewing Body-Worn Camera Footage, Prison Calls, and Grand Jury Transcripts.",
+          "start_date": "2020-06",
+          "end_date": "2020-08"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Maryland School of Law",
+          "degree": "Doctor of Law - Jd",
+          "field_of_study": "Law",
+          "start_date": "2019",
+          "end_date": "2022"
+        },
+        {
+          "school": "University of Colorado Boulder",
+          "degree": "Bachelor's Degree",
+          "field_of_study": "Environmental Studies",
+          "start_date": "2015",
+          "end_date": "2018"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0010",
+      "name": "Sean M Aday",
+      "matched_profile_name": "Sean Aday",
+      "match_status": "matched",
+      "match_confidence": "moderate",
+      "match_type": "fuzzy",
+      "linkedin_url": "https://www.linkedin.com/in/sean-aday-05b61b14",
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [
+        {
+          "language": "English",
+          "proficiency": null
+        }
+      ],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "fuzzy",
+          "match_confidence": "moderate"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0011",
+      "name": "Adam J. Aviv",
+      "matched_profile_name": "Adam Aviv",
+      "match_status": "matched",
+      "match_confidence": "moderate",
+      "match_type": "fuzzy",
+      "linkedin_url": "https://www.linkedin.com/in/adam-aviv-3583167",
+      "past_employment": [
+        {
+          "company": "United States Naval Academy",
+          "title": "Assistant Professor",
+          "major_contribution": "Assistant Professor at United States Naval Academy",
+          "start_date": "2013-08",
+          "end_date": "2019-07"
+        },
+        {
+          "company": "Swarthmore College",
+          "title": "Visiting Assistant Professor of Computer Science",
+          "major_contribution": null,
+          "start_date": "2012-08",
+          "end_date": "2013-07"
+        },
+        {
+          "company": "University of Pennsylvania",
+          "title": "Ph D Student",
+          "major_contribution": null,
+          "start_date": "2007-09",
+          "end_date": "2012-12"
+        },
+        {
+          "company": "At&t Labs, Inc",
+          "title": "Student Summer Intern",
+          "major_contribution": "Intern Research Position at At&t Shannon Laboratories Working on the Security and Operations on the Cellular Data Network.",
+          "start_date": "2011-06",
+          "end_date": "2011-08"
+        },
+        {
+          "company": "At&t Labs, Inc",
+          "title": "Student Summer Intern",
+          "major_contribution": "At&t Labs Summer Internship Program. Mentor: Trevor Jim",
+          "start_date": "2010-06",
+          "end_date": "2010-08"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Pennsylvania",
+          "degree": "Doctor of Philosophy",
+          "field_of_study": "Computer Science",
+          "start_date": "2007-01",
+          "end_date": "2009"
+        },
+        {
+          "school": "University of Pennsylvania",
+          "degree": "m.s.e",
+          "field_of_study": "Computer Science",
+          "start_date": "2007",
+          "end_date": "2009"
+        },
+        {
+          "school": "Columbia University",
+          "degree": "Bachelor of Science",
+          "field_of_study": "Computer Science",
+          "start_date": "2003-01",
+          "end_date": "2007"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "fuzzy",
+          "match_confidence": "moderate"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0012",
+      "name": "Hyeong-Ah Choi",
+      "matched_profile_name": "Hyeong-Ah Choi",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/hyeong-ah-choi-4446a960",
+      "past_employment": [],
+      "education": [
+        {
+          "school": "Northwestern University",
+          "degree": "Doctor of Philosophy (Phd)",
+          "field_of_study": "Computer Science",
+          "start_date": null,
+          "end_date": "1986"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0013",
+      "name": "Shi Feng",
+      "matched_profile_name": "Shi Feng",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/shi-feng-602460156",
+      "past_employment": [
+        {
+          "company": "New York University",
+          "title": "Postdoctoral Researcher",
+          "major_contribution": "Alignment Research Group; Scalable Oversight",
+          "start_date": "2023-08",
+          "end_date": "2024-08"
+        },
+        {
+          "company": "The University of Chicago",
+          "title": "Postdoctoral Fellow",
+          "major_contribution": null,
+          "start_date": "2021-11",
+          "end_date": "2024-08"
+        },
+        {
+          "company": "Salesforce",
+          "title": "Research Intern",
+          "major_contribution": "Poisoning Attack Against Language Models.",
+          "start_date": "2020-06",
+          "end_date": "2020-08"
+        },
+        {
+          "company": "Microsoft",
+          "title": "Research Intern",
+          "major_contribution": "Domain Adaptation for Machine Translation.",
+          "start_date": "2018-06",
+          "end_date": "2018-08"
+        },
+        {
+          "company": "Microsoft",
+          "title": "Research Intern",
+          "major_contribution": "Attention-Based Neural Machine Translation.",
+          "start_date": "2015-06",
+          "end_date": "2016-01"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Maryland",
+          "degree": "Doctor of Philosophy - PhD",
+          "field_of_study": "Computer Science",
+          "start_date": "2016",
+          "end_date": "2021"
+        },
+        {
+          "school": "Shanghai Jiao Tong University",
+          "degree": "Bachelor's Degree",
+          "field_of_study": "Computer Science",
+          "start_date": "2012",
+          "end_date": "2016"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0014",
+      "name": "James Hahn",
+      "matched_profile_name": "James Hahn",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/james-hahn-9b60103",
+      "past_employment": [
+        {
+          "company": "George Washington University",
+          "title": "Director Institute for Computer Graphics",
+          "major_contribution": null,
+          "start_date": "1997-06",
+          "end_date": "2025-06"
+        },
+        {
+          "company": "The George Washington University",
+          "title": "Director Institute for Biomedical Engineering",
+          "major_contribution": null,
+          "start_date": "2004-04",
+          "end_date": "2016-06"
+        },
+        {
+          "company": "George Washington University",
+          "title": "Chairman Department of Computer Science",
+          "major_contribution": null,
+          "start_date": "2005-07",
+          "end_date": "2008-06"
+        }
+      ],
+      "education": [
+        {
+          "school": "The Ohio State University",
+          "degree": "ph.d.",
+          "field_of_study": "Computer Science",
+          "start_date": "1983-09",
+          "end_date": "1989-05"
+        },
+        {
+          "school": "Ucla",
+          "degree": "Master of Science - Ms",
+          "field_of_study": "Physics",
+          "start_date": "1979-09",
+          "end_date": "1981-05"
+        },
+        {
+          "school": "University of South Carolina",
+          "degree": "Bachelor of Science - Bs",
+          "field_of_study": "Physics, Math, Computer Science",
+          "start_date": "1975-09",
+          "end_date": "1979-05"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [
+        {
+          "language": "English",
+          "proficiency": "native"
+        },
+        {
+          "language": "Korean",
+          "proficiency": "native"
+        }
+      ],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0015",
+      "name": "Rebecca Hwa",
+      "matched_profile_name": "Rebecca T Hwa",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/rebecca-hwa-4b320b",
+      "past_employment": [
+        {
+          "company": "University of Pittsburgh",
+          "title": "Professor",
+          "major_contribution": null,
+          "start_date": "2020-10",
+          "end_date": "2023-06"
+        },
+        {
+          "company": "National Science Foundation",
+          "title": "Program Director",
+          "major_contribution": null,
+          "start_date": "2019-05",
+          "end_date": "2023-05"
+        },
+        {
+          "company": "University of Pittsburgh",
+          "title": "Associate Professor",
+          "major_contribution": null,
+          "start_date": "2009-09",
+          "end_date": "2020-09"
+        },
+        {
+          "company": "University of Pittsburgh",
+          "title": "Assistant Professor",
+          "major_contribution": null,
+          "start_date": "2003-08",
+          "end_date": "2009-09"
+        },
+        {
+          "company": "University of Maryland",
+          "title": "Postdoctoral Research Fellow",
+          "major_contribution": "Developed Learning Algorithms for Cross-Language Processing and Machine Translation.",
+          "start_date": "2000-12",
+          "end_date": "2003-06"
+        },
+        {
+          "company": "Applied Language Technologies",
+          "title": "Independent Contractor",
+          "major_contribution": "Conducted Experiments to Test Out Different Noise Cancellation Techniques to Enhance Clarity Over Telephone Lines for Better Speech Recognition Performance.",
+          "start_date": "1995-06",
+          "end_date": "1996-06"
+        }
+      ],
+      "education": [
+        {
+          "school": "Harvard University",
+          "degree": "Doctor of Philosophy",
+          "field_of_study": "Computer Science",
+          "start_date": "1993",
+          "end_date": "2001"
+        },
+        {
+          "school": "Ucla",
+          "degree": "Bachelor of Science",
+          "field_of_study": "Computer Science & Engineering",
+          "start_date": "1989",
+          "end_date": "1993"
+        },
+        {
+          "school": "Ucla Henry Samueli School of Engineering and Applied Science",
+          "degree": "Bachelor of Science - Bs",
+          "field_of_study": null,
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0016",
+      "name": "Sibin Mohan",
+      "matched_profile_name": "Sibin Mohan",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/sibinmohan",
+      "past_employment": [
+        {
+          "company": "Oregon State University",
+          "title": "Associate Professor",
+          "major_contribution": null,
+          "start_date": "2021-09",
+          "end_date": "2022-08"
+        },
+        {
+          "company": "University of Illinois at Urbana-Champaign",
+          "title": "Research Scientist",
+          "major_contribution": "Information Trust Institute (iti)http://www.iti.illinois.edu/research:- Security for Cyber-Physical and Embedded Systems- Intrusion Detection for Safety-Critical Systems- Design & Analysis of Embedded Architectures- Automobiles, Scada Systems, Avionics, Medical Devices, Etc.",
+          "start_date": "2012-02",
+          "end_date": "2015-12"
+        },
+        {
+          "company": "University of Illinois at Urbana-Champaign",
+          "title": "Visiting Research Scientist",
+          "major_contribution": "Research Topics: Analysis of Computer Systems (Especially Embedded Systems). Particular Topics:- Security for Embedded/Real-Time Systems- System Composition Analysis and Solutions for Safety-Critical Systems Such as Avionics, Medical Devices, Etc.- Analysis of Contemporary Microprocessors for Use in Embedded Systems (Multicore Processors, Out of Order Processors, Etc.)- Gpgpu's in Real-Time Embedded Systems",
+          "start_date": "2009-08",
+          "end_date": "2012-02"
+        },
+        {
+          "company": "University of Illinois at Urbana-Champaign",
+          "title": "Post-Doctoral Research Associate",
+          "major_contribution": "Research Topics: Analysis of Computer Systems (Especially Embedded Systems). Particular Topics:- Security for Embedded/Real-Time Systems- System Composition Analysis and Solutions for Safety-Critical Systems Such as Avionics, Medical Devices, Etc.- Analysis of Contemporary Microprocessors for Use in Embedded Systems (Multicore Processors, Out of Order Processors, Etc.)",
+          "start_date": "2008-09",
+          "end_date": "2009-12"
+        },
+        {
+          "company": "North Carolina State University",
+          "title": "Research Assistant",
+          "major_contribution": "* High-Level Research Areas: * Systems (Embedded & Real-Time Systems, Cyber-Physical Systems, Operating Systems) * Computer Architecture * Compilers * Dissertation Research: Novel Analysis Techniques for Modern Architectures for Use in Embedded/Real-Time Systems. * Keywords: Real-Time, Worst-Case Execution Time, Wcet, Timing Analysis, Out-of-Order Processing, Dynamic Branch Prediction",
+          "start_date": "2002-08",
+          "end_date": "2008-08"
+        },
+        {
+          "company": "Microsoft Research",
+          "title": "Research Intern",
+          "major_contribution": "Analysis of Temporal Aspects of Distributed Real-Time Systems",
+          "start_date": "2007-05",
+          "end_date": "2007-08"
+        },
+        {
+          "company": "Qualcomm",
+          "title": "Cpu Engineering Intern",
+          "major_contribution": "Development of Dynamic Voltage Scaling (Dvs) Algorithms for Soft Real-Time Systems and Evaluation of Arm DVS Board",
+          "start_date": "2004-05",
+          "end_date": "2004-08"
+        },
+        {
+          "company": "Hewlett-Packard",
+          "title": "Software Engineer",
+          "major_contribution": "Development/Support for Osi Stack and File-Transfer and Access Management (Ftam) in Hp Unix (Hp-Ux)",
+          "start_date": "2001-10",
+          "end_date": "2002-08"
+        }
+      ],
+      "education": [
+        {
+          "school": "North Carolina State University",
+          "degree": "Doctor of Philosophy (ph.d.)",
+          "field_of_study": "Computer Science",
+          "start_date": "2002-01",
+          "end_date": "2008"
+        },
+        {
+          "school": "North Carolina State University",
+          "degree": "Master of Science (m.s.)",
+          "field_of_study": "Computer Science",
+          "start_date": "2002-01",
+          "end_date": "2004"
+        },
+        {
+          "school": "Pes Institute of Technology",
+          "degree": "Bachelor of Engineering",
+          "field_of_study": "Computer Science & Engineering",
+          "start_date": "1997-01",
+          "end_date": "2001"
+        },
+        {
+          "school": "Frank Anthony Public School",
+          "degree": "High School",
+          "field_of_study": null,
+          "start_date": "1985-01",
+          "end_date": "1997-12"
+        },
+        {
+          "school": "People's Education Society Institute of Technology",
+          "degree": null,
+          "field_of_study": "Education",
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [
+        {
+          "language": "English",
+          "proficiency": "native"
+        }
+      ],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0017",
+      "name": "Bhagirath Narahari",
+      "match_status": "no_match",
+      "match_confidence": null,
+      "linkedin_url": null,
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": null
+    },
+    {
+      "faculty_id": "gwu-0018",
+      "name": "Gabriel Parmer",
+      "matched_profile_name": "Gabriel Parmer",
+      "match_status": "matched",
+      "match_confidence": "moderate",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/gabriel-parmer-2755a2346",
+      "past_employment": [],
+      "education": [
+        {
+          "school": "Boston University",
+          "degree": "Bachelor of Science",
+          "field_of_study": "Computer Science",
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "past_company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "moderate"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0019",
+      "name": "Robert Pless",
+      "matched_profile_name": "Robert Hayden Pless Jr",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/robert-pless-0052603",
+      "past_employment": [
+        {
+          "company": "George Washington University",
+          "title": "Department Chair Computer Science",
+          "major_contribution": "In January 2017, I Start as the Patrick and Donna Martin Endowed Professor and Chair of Computer Science Department at Gw. I Will Continue Research on Computer Vision and Big Data, Especially as It Relates to Geometric Inference, Social Justice, Remote Sensing and Phenotype Estimation.",
+          "start_date": "2016-12",
+          "end_date": "2022-12"
+        },
+        {
+          "company": "Washington University in St. Louis",
+          "title": "Director Media and Machines Laboratory",
+          "major_contribution": "I Co-Founded and Now Direct the Media and Machines Laboratory at Washington University. This Lab Comprises 5 Faculty and About 25 PhD Students, All of Whom Work in the Areas of Big Data, Artificial Intelligence, Computer Vision, Computer Graphics, or Human Computer Interaction.",
+          "start_date": "2007-05",
+          "end_date": "2016-12"
+        },
+        {
+          "company": "Washington University in Saint Louis",
+          "title": "Professor",
+          "major_contribution": "My Research Area Is Computer Vision, With a Focus on Understanding Motion and Change in Imagery --- With Applications to Environmental Monitoring, Defense Applications and Medical Image Understanding.",
+          "start_date": "2000-01",
+          "end_date": "2016-12"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Maryland",
+          "degree": "Doctor of Philosophy",
+          "field_of_study": "Computer Science",
+          "start_date": "1994-01",
+          "end_date": "2000-01"
+        },
+        {
+          "school": "University of Maryland, College Park",
+          "degree": "Doctor of Philosophy",
+          "field_of_study": "Computer Science",
+          "start_date": "1994",
+          "end_date": "2000"
+        },
+        {
+          "school": "Cornell University",
+          "degree": "Bachelor of Science",
+          "field_of_study": "Computer Science",
+          "start_date": "1990-01",
+          "end_date": "1994"
+        },
+        {
+          "school": "Montgomery Blair High School",
+          "degree": null,
+          "field_of_study": null,
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0020",
+      "name": "Rahul Simha",
+      "match_status": "no_match",
+      "match_confidence": null,
+      "linkedin_url": null,
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": null
+    },
+    {
+      "faculty_id": "gwu-0021",
+      "name": "Poorvi Vora",
+      "matched_profile_name": "Poorvi Vora",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/poorvi-vora-64755a16",
+      "past_employment": [
+        {
+          "company": "The George Washington University",
+          "title": "Associate Professor",
+          "major_contribution": null,
+          "start_date": "2009-09",
+          "end_date": "2015-08"
+        },
+        {
+          "company": "Indian Institute of Technology, Bombay",
+          "title": "Visiting Associate Professor",
+          "major_contribution": "On Sabbatical From Gw for Academic Year 2011-2012",
+          "start_date": "2011-09",
+          "end_date": "2012-05"
+        },
+        {
+          "company": "The George Washington University",
+          "title": "Assistant Professor",
+          "major_contribution": null,
+          "start_date": "2003-08",
+          "end_date": "2009-08"
+        },
+        {
+          "company": "Hewlett-Packard Co",
+          "title": "Various",
+          "major_contribution": null,
+          "start_date": "1995-01",
+          "end_date": "2003-01"
+        },
+        {
+          "company": "Hewlett Packard Enterprise",
+          "title": "Various",
+          "major_contribution": null,
+          "start_date": "1995",
+          "end_date": "2003"
+        },
+        {
+          "company": "Indian Institute of Technology, Bombay",
+          "title": "Assistant Professor",
+          "major_contribution": null,
+          "start_date": "1994-07",
+          "end_date": "1995-10"
+        },
+        {
+          "company": "Indian Institute of Technology, Delhi",
+          "title": "Lecturer",
+          "major_contribution": null,
+          "start_date": "1994-05",
+          "end_date": "1994-08"
+        }
+      ],
+      "education": [
+        {
+          "school": "North Carolina State University",
+          "degree": "ph.d.",
+          "field_of_study": "Electrical Engineering",
+          "start_date": "1990",
+          "end_date": "1993"
+        },
+        {
+          "school": "Cornell University",
+          "degree": "Master of Science",
+          "field_of_study": "Mathematics",
+          "start_date": "1988",
+          "end_date": "1990"
+        },
+        {
+          "school": "North Carolina State University",
+          "degree": "Doctor of Philosophy",
+          "field_of_study": "Electrical Engineering",
+          "start_date": "1986",
+          "end_date": "1988"
+        },
+        {
+          "school": "North Carolina State University",
+          "degree": "M. S.",
+          "field_of_study": "Electrical Engineering",
+          "start_date": "1986",
+          "end_date": "1988"
+        },
+        {
+          "school": "Indian Institute of Technology, Bombay",
+          "degree": "B. Tech",
+          "field_of_study": "Eee",
+          "start_date": "1982",
+          "end_date": "1986"
+        },
+        {
+          "school": "The Scholar High School",
+          "degree": null,
+          "field_of_study": null,
+          "start_date": "1969",
+          "end_date": "1980"
+        },
+        {
+          "school": "Jaihind College",
+          "degree": null,
+          "field_of_study": null,
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0022",
+      "name": "Timothy Wood",
+      "matched_profile_name": "Timothy Wood",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/twwood",
+      "past_employment": [
+        {
+          "company": "The George Washington University",
+          "title": "Associate Professor",
+          "major_contribution": null,
+          "start_date": "2017-06",
+          "end_date": "2024-09"
+        },
+        {
+          "company": "Booz Allen Hamilton",
+          "title": "Cybersecurity Operations Manager",
+          "major_contribution": null,
+          "start_date": "2018-08",
+          "end_date": "2024-05"
+        },
+        {
+          "company": "The George Washington University",
+          "title": "Interim Cs Department Chair",
+          "major_contribution": null,
+          "start_date": "2023-01",
+          "end_date": "2023-08"
+        },
+        {
+          "company": "C2 Solutions Group, Inc",
+          "title": "Cybersecurity and Governance Analyst",
+          "major_contribution": null,
+          "start_date": "2015-01",
+          "end_date": "2018-08"
+        },
+        {
+          "company": "George Washington University",
+          "title": "Assistant Professor",
+          "major_contribution": "Assistant Professor at George Washington University",
+          "start_date": "2011-01",
+          "end_date": "2017-06"
+        },
+        {
+          "company": "CSC",
+          "title": "Management Consultant",
+          "major_contribution": "Enterprise Architecture Soa Governance for CMS Decc. Program Coordinator for CSC Technology Transformation.",
+          "start_date": "2011-02",
+          "end_date": "2015-01"
+        },
+        {
+          "company": "University of Massachusetts Amherst",
+          "title": "Research Assistant",
+          "major_contribution": null,
+          "start_date": "2005-01",
+          "end_date": "2011-06"
+        },
+        {
+          "company": "Citi Group",
+          "title": "Technology Leadership Program Intern",
+          "major_contribution": "Worked Primarily in Metrics & Capacity Planning",
+          "start_date": "2010-05",
+          "end_date": "2010-08"
+        },
+        {
+          "company": "At&t Research",
+          "title": "Research Intern",
+          "major_contribution": "I Worked on Cloud Computing and VPNS During an Internship at At&t Research With Kobus Van Der Merwe and k.k. Ramakrishnan.",
+          "start_date": "2008-09",
+          "end_date": "2008-12"
+        },
+        {
+          "company": "Hewlett-Packard Laboratories",
+          "title": "Research Intern",
+          "major_contribution": "Worked With Lucy Cherkasova on Modeling the Overheads of Virtualization Layers.",
+          "start_date": "2007-05",
+          "end_date": "2008-09"
+        },
+        {
+          "company": "Rutgers University",
+          "title": "Undergraduate Researcher",
+          "major_contribution": "Worked on Security Techniques for Wireless Sensor Networks With Dr. Yanyong Zhang.",
+          "start_date": "2003-12",
+          "end_date": "2005-05"
+        },
+        {
+          "company": "Rutgers University",
+          "title": "Winlab Summer Intern",
+          "major_contribution": "Intern at Rutgers Winlab. I Worked on an Autonomous Robot Platform Which Navigated Hallways, Mapping Wireless Signal Strength as It Moved.",
+          "start_date": "2003-02",
+          "end_date": "2003-08"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Massachusetts Amherst",
+          "degree": "Doctor of Philosophy",
+          "field_of_study": "Computer Science",
+          "start_date": "2005-01-01",
+          "end_date": "2011-01"
+        },
+        {
+          "school": "Penn State University",
+          "degree": "Bachelor of Science (Bs)",
+          "field_of_study": "Information Sciences and Technology",
+          "start_date": "2006",
+          "end_date": "2010"
+        },
+        {
+          "school": "Rutgers University",
+          "degree": "Bachelor of Science",
+          "field_of_study": "Electrical and Computer Engineering",
+          "start_date": "2001-01-01",
+          "end_date": "2005"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name",
+            "past_company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0023",
+      "name": "Arkady Yerukhimovich",
+      "matched_profile_name": "Arkady Yerukhimovich",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/arkady-yerukhimovich-79b9324",
+      "past_employment": [
+        {
+          "company": "The George Washington University",
+          "title": "Assistant Professor",
+          "major_contribution": null,
+          "start_date": "2018-08",
+          "end_date": "2024-08"
+        },
+        {
+          "company": "Mit Lincoln Laboratory",
+          "title": "Technical Staff",
+          "major_contribution": "Technical Staff at Mit Lincoln Laboratory",
+          "start_date": "2011-10",
+          "end_date": "2018-07"
+        },
+        {
+          "company": "University of Maryland, College Park",
+          "title": "Graduate Assistant",
+          "major_contribution": null,
+          "start_date": "2004-08",
+          "end_date": "2011-09"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Maryland",
+          "degree": "Doctor of Philosophy (ph.d.)",
+          "field_of_study": "Computer Science",
+          "start_date": "2004-01",
+          "end_date": "2011"
+        },
+        {
+          "school": "Brown University",
+          "degree": "Bachelor of Science",
+          "field_of_study": "Computer Science, Math-Physics",
+          "start_date": "1999-01",
+          "end_date": "2003"
+        },
+        {
+          "school": "Classical High School",
+          "degree": null,
+          "field_of_study": null,
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0024",
+      "name": "Abdou Youssef",
+      "matched_profile_name": "Abdou Youssef",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/abdou-youssef-81a07a66",
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0025",
+      "name": "Jie Zhou",
+      "matched_profile_name": "Jie Zhou",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/jie-zhou-b2456270",
+      "past_employment": [
+        {
+          "company": "University of Rochester",
+          "title": "Postdoctoral Researcher",
+          "major_contribution": null,
+          "start_date": "2023-08",
+          "end_date": "2024-07"
+        },
+        {
+          "company": "Rockstar Games",
+          "title": "Compiler Engineer",
+          "major_contribution": "Worked on Rockstar's Compiler in the Core Security Team.",
+          "start_date": "2022-11",
+          "end_date": "2023-06"
+        },
+        {
+          "company": "Microsoft",
+          "title": "Research Intern",
+          "major_contribution": "Worked in the Cloud and Infrastructure Security Group of MSR Under the Supervision of Dr. Sangho lee.co-developed an Algorithm to Optimize Away Redundant Function Calls in Large C/C++ Programs.",
+          "start_date": "2020-06",
+          "end_date": "2020-08"
+        },
+        {
+          "company": "Microsoft",
+          "title": "Research Intern",
+          "major_contribution": "Worked on the Check C Project Under the Supervision of Dr. David tarditi.enhancing Checked C With Temporal Memory Safety.",
+          "start_date": "2019-06",
+          "end_date": "2019-08"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Rochester",
+          "degree": "Doctor of Philosophy - PhD",
+          "field_of_study": "Computer Science",
+          "start_date": "2017-01",
+          "end_date": "2022"
+        },
+        {
+          "school": "University of Rochester",
+          "degree": "Master's Degree",
+          "field_of_study": "Computer Science",
+          "start_date": "2015-01",
+          "end_date": "2017-01"
+        },
+        {
+          "school": "Xiamen University",
+          "degree": "Bachelor of Engineering (b.e.)",
+          "field_of_study": "Automation",
+          "start_date": "2010-01",
+          "end_date": "2015"
+        },
+        {
+          "school": "Xuzhou No. 1 Middle School",
+          "degree": "High School Diploma",
+          "field_of_study": null,
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0026",
+      "name": "Ayah Zirikly",
+      "matched_profile_name": "Ayah Zirikly",
+      "match_status": "matched",
+      "match_confidence": "moderate",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/ayahzirikly",
+      "past_employment": [
+        {
+          "company": "The National Institutes of Health",
+          "title": "Subject Matter Expert",
+          "major_contribution": null,
+          "start_date": "2020-09",
+          "end_date": "2022-12"
+        },
+        {
+          "company": "The National Institutes of Health",
+          "title": "Research Scientist",
+          "major_contribution": null,
+          "start_date": "2019-08",
+          "end_date": "2020-09"
+        },
+        {
+          "company": "The National Institutes of Health",
+          "title": "Postdoctoral Research Fellow",
+          "major_contribution": null,
+          "start_date": "2017-11",
+          "end_date": "2019-08"
+        },
+        {
+          "company": "George Washington University",
+          "title": "Research Assistant",
+          "major_contribution": "Research Assistant and Developer in the Area of Arabic Named Entity Recognition, Named Entity Disambiguation and Clustering in Arabic and English.",
+          "start_date": "2013-01",
+          "end_date": "2017-10"
+        },
+        {
+          "company": "Rakuten",
+          "title": "Research Scientist Intern",
+          "major_contribution": "Cross-Lingual Named Entity Recognition Without the Use of Parallel Data in E-Commerce Supervisor: Masato Hagiwara",
+          "start_date": "2014-05",
+          "end_date": "2014-08"
+        },
+        {
+          "company": "George Washington University",
+          "title": "Graduate Teaching Assistant",
+          "major_contribution": "* Graduate Teaching Assistant at the Department of Computer Science in the School of Engineering and Applied Sciences For: * Introduction to Statistical Natural Language Processing * Algorithms and Data Structures * Introduction to Software Development * Discrete Mathematics",
+          "start_date": "2008-09",
+          "end_date": "2013"
+        },
+        {
+          "company": "Columbia University in the City of New York",
+          "title": "Research Assistant",
+          "major_contribution": "Research Under the Supervision of Dr. Mona Diab in the Area of Named Entity Aliasing Recognition, Disambiguation and Transliteration in Arabic and English Using Unsupervised Machine Learning Methodologies and Latent Dirichlet Allocation (Lda)",
+          "start_date": "2012-05",
+          "end_date": "2012-08"
+        },
+        {
+          "company": "Clark and Brody",
+          "title": "Consultant and Researcher",
+          "major_contribution": "Consultant and Researcher in the Early History and Development of Certain Language Features of the HTML Language",
+          "start_date": "2011-06",
+          "end_date": "2011-08"
+        },
+        {
+          "company": "FDA",
+          "title": "Programmer/Researcher",
+          "major_contribution": "Food and Drug Administration (Fda), Silver Spring, Md Programmer/Researcher in the Area of Enhancing Medical Display Information Systems to Aid in the Accuracy of Cancer Diagnosis. This Research Included the Application of Multiple Algorithms to Provide Better Contrast in the Display of Cancer and Abnormality Detection Screening. This System Was Tested by Clinical Practitioners That Provided Feedback for Creation and Expansion of the Projects Scope and Complexity",
+          "start_date": "2008",
+          "end_date": "2008"
+        }
+      ],
+      "education": [
+        {
+          "school": "Stanford University",
+          "degree": null,
+          "field_of_study": null,
+          "start_date": "2011",
+          "end_date": "2011"
+        },
+        {
+          "school": "Damascus University",
+          "degree": "Bachelor of Science",
+          "field_of_study": "Computer Science",
+          "start_date": "2001",
+          "end_date": "2006"
+        },
+        {
+          "school": "The George Washington University",
+          "degree": "Doctor of Philosophy",
+          "field_of_study": "Computer Science",
+          "start_date": "2015",
+          "end_date": null
+        },
+        {
+          "school": "The George Washington University",
+          "degree": "Master of Science",
+          "field_of_study": "Computer Science",
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [
+        {
+          "language": "Arabic",
+          "proficiency": null
+        },
+        {
+          "language": "Dutch",
+          "proficiency": "basic"
+        },
+        {
+          "language": "English",
+          "proficiency": null
+        },
+        {
+          "language": "French",
+          "proficiency": "professional"
+        },
+        {
+          "language": "German",
+          "proficiency": "native"
+        }
+      ],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "past_company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "moderate"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0027",
+      "name": "Mina Attia",
+      "matched_profile_name": "Mina Attia",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/mina-attia-646488290",
+      "past_employment": [
+        {
+          "company": "The George Washington University",
+          "title": "Assistant Professor and Program Co-Director",
+          "major_contribution": null,
+          "start_date": "2019-08",
+          "end_date": "2025-08"
+        }
+      ],
+      "education": [
+        {
+          "school": "James Madison University",
+          "degree": "Doctor of Philosophy - PhD",
+          "field_of_study": "Counseling and Supervision",
+          "start_date": null,
+          "end_date": "2019"
+        },
+        {
+          "school": "The Johns Hopkins University",
+          "degree": "Master of Science - Ms",
+          "field_of_study": "Clinical Mental Health Counseling",
+          "start_date": null,
+          "end_date": "2016"
+        },
+        {
+          "school": "University of Maryland Baltimore County",
+          "degree": "Bachelor of Arts - Ba",
+          "field_of_study": "Psychology",
+          "start_date": null,
+          "end_date": "2012"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0028",
+      "name": "Scott Beveridge",
+      "matched_profile_name": "Scott Beveridge",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/scott-beveridge-ph-d-lcpc-s-crc-cve-cdms-abve-d-75432313",
+      "past_employment": [
+        {
+          "company": "Iarp",
+          "title": "Member",
+          "major_contribution": "2010 to 2015 - I Currently Serve Iarp by Working as a Commissioner for the Counsel on Rehabilitation Education (Core) on a Pro Bono Basis Accreditating Rehabilitation Counseling Programs. In 2014 I Was Nominated and Elected Chair of the Graduate Commission.",
+          "start_date": "1993",
+          "end_date": "2015"
+        },
+        {
+          "company": "University of Maryland",
+          "title": "Research Associate Professor",
+          "major_contribution": "Coordinated, Developed and Recruited for the Job Development & Job Placement Certificate Program. Duties Included Teaching Undergraduate and Graduate Counseling Courses, Internship Courses, Distance Education Courses (e.g., Blackboard, Web Ct), Establishing and Maintaining Relationships With Human Service, Federal, and State Agencies. Mentored and Advised Graduate and Doctoral Candidates and Pursued External Sources of Funding.",
+          "start_date": "2004",
+          "end_date": "2007"
+        },
+        {
+          "company": "University of Maryland, College Park",
+          "title": "Research Associate Professor",
+          "major_contribution": "Coordinated, Developed and Recruited for the Job Development & Job Placement Certificate Program. Duties Included Teaching Undergraduate and Graduate Counseling Courses, Internship Courses, Distance Education Courses (e.g., Blackboard, Web Ct), Establishing and Maintaining Relationships With Human Service, Federal, and State Agencies. Mentored and Advised Graduate and Doctoral Candidates and Pursued External Sources of Funding.",
+          "start_date": "2004",
+          "end_date": "2007"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Maryland",
+          "degree": "Doctor of Philosophy",
+          "field_of_study": "Counseling/Rehabilitation Counseling",
+          "start_date": "2000-01",
+          "end_date": "2003"
+        },
+        {
+          "school": "Towson University",
+          "degree": "Bachelor of Arts (b.a.) in Economics/Business Administration",
+          "field_of_study": "Master of Arts (m.a.) in Counseling Psychology/Rehabilitation Counseling",
+          "start_date": "1989-01",
+          "end_date": "1994-01"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0029",
+      "name": "Brian Casemore",
+      "match_status": "no_match",
+      "match_confidence": null,
+      "linkedin_url": null,
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": null
+    },
+    {
+      "faculty_id": "gwu-0030",
+      "name": "Jihae Cha",
+      "matched_profile_name": "Jihae Cha",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/jihae-jay-cha-771a4180",
+      "past_employment": [
+        {
+          "company": "Arizona State University",
+          "title": "Postdoctoral Research Scholar",
+          "major_contribution": "- Postdoctoral Research Scholar for the Mastercard Foundation Scholars Program Elearning Initiative (Monitoring, Evaluation, Research & Learning Team)- Partnering Institutions: Aims (Multi-Site), American Univ. In Beirut (Lebanon), Ashesi Univ. (Ghana), Earth Univ. (Costa Rica), Knust (Ghana), Makerere Univ. (Uganda), Usiu-a (Kenya), Univ. Of Abomey-Calavi (Benin), Univ. Of Gondar (Ethiopia), and Univ. Of Rwanda (Rwanda).",
+          "start_date": "2021-08",
+          "end_date": "2022-08"
+        },
+        {
+          "company": "Inter-Agency Network for Education in Emergencies",
+          "title": "Consultant",
+          "major_contribution": "- Teachers in Crisis Context (Ticc) Event Series 2021 (https://inee.org/ticc-event-series)",
+          "start_date": "2021-04",
+          "end_date": "2021-10"
+        },
+        {
+          "company": "Handong Global University",
+          "title": "Lecturer",
+          "major_contribution": "- Becoming Capable and Responsible Global Citizens: Leaders and Entrepreneurs, Spring 2021- Capacity Building as a Global Citizen: Acquiring 4cs- Critical Thinking, Creativity, Collaboration and Compassion, Fall 2020",
+          "start_date": "2020-08",
+          "end_date": "2021-08"
+        },
+        {
+          "company": "United Nations Academic Impact",
+          "title": "Research Fellow",
+          "major_contribution": "- Curriculum Development: Kim Young-Gil Grace School's Global Citizenship Education & Institute of Global Education - Research: Measuring University Students' Perceptions of Global Citizenship [Mixed Methods]",
+          "start_date": "2020-02",
+          "end_date": "2021-08"
+        },
+        {
+          "company": "Teachers College, Columbia University",
+          "title": "Research and Teaching Assistant",
+          "major_contribution": "Research Projects- Playful Learning in Crisis Settings (Plics), 2020-2021- Building Resilience in Crises Through Education (Brice), 2019 - Teachers for Teachers Initiative, 2016-2017 - Urban Refugee Education, 2015-2016- Teacher Identity and Professional Development, 2015courses & Workshop- Qualitative Data Analysis Workshop Series, Fall 2019 - Doctoral Seminar: Proposal Writing (G. Russell), Fall 2019 - Mixed Methods in Int'l and Comparative Education (G. Russell), Summer 2018- Curriculum and Pedagogy in International Contexts (M. Mendenhall), Spring 2018 - Qualitative Research in Comparative and Int'l Education (M. Mendenhall), Spring 2017- Education in Emergencies (M. Mendenhall), Fall 2017",
+          "start_date": "2015-06",
+          "end_date": "2021-05"
+        },
+        {
+          "company": "Teachers College, Columbia University",
+          "title": "Instructor in the Economics and Education Program",
+          "major_contribution": "- Research, Writing and Professional Seminar in the Economics and Education, Spring 2020",
+          "start_date": "2020-01",
+          "end_date": "2020-05"
+        },
+        {
+          "company": "Teachers College, Columbia University",
+          "title": "Case Study Development and Teachers Participation Coordinator",
+          "major_contribution": null,
+          "start_date": "2019-08",
+          "end_date": "2019-12"
+        },
+        {
+          "company": "Teachers College, Columbia University",
+          "title": "Doctoral Fellow in the International and Comparative Education Program",
+          "major_contribution": null,
+          "start_date": "2016-09",
+          "end_date": "2019-05"
+        },
+        {
+          "company": "Ministry of Foreign Affairs, Republic of Korea",
+          "title": "Research Assistant",
+          "major_contribution": "International Security Division",
+          "start_date": "2012-11",
+          "end_date": "2013-03"
+        },
+        {
+          "company": "Ministry of Foreign Affairs, Republic of Korea",
+          "title": "Delegation Liaison Officer for the Foreign Minister of South Sudan",
+          "major_contribution": "The 3rd Korea-African Union Forum Preparatory Secretariat",
+          "start_date": "2012-10",
+          "end_date": "2012-10"
+        },
+        {
+          "company": "Ministry of Foreign Affairs, Republic of Korea",
+          "title": "Delegation Liaison Officer for the Vice President of the Philippines",
+          "major_contribution": "Seoul Nuclear Security Summit Preparatory Secretariat",
+          "start_date": "2012-01",
+          "end_date": "2012-03"
+        },
+        {
+          "company": "Business and Industry Advisory Committee to the Oecd",
+          "title": "Policy Assistant",
+          "major_contribution": null,
+          "start_date": "2010-09",
+          "end_date": "2010-12"
+        }
+      ],
+      "education": [
+        {
+          "school": "Teachers College, Columbia University",
+          "degree": "Doctor of Education - Edd",
+          "field_of_study": "International Educational Development",
+          "start_date": "2016",
+          "end_date": "2021-06"
+        },
+        {
+          "school": "Teachers College, Columbia University",
+          "degree": "Master's Degree",
+          "field_of_study": "International Educational Development",
+          "start_date": "2013",
+          "end_date": "2015"
+        },
+        {
+          "school": "Ewha Womans University 이화여자대학교",
+          "degree": "Bachelor's Degree",
+          "field_of_study": "International Relations",
+          "start_date": "2007",
+          "end_date": "2012"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0031",
+      "name": "Jaehwa Choi",
+      "matched_profile_name": "Jaehwa Choi",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/jaehwa-choi-0b578a37",
+      "past_employment": [],
+      "education": [
+        {
+          "school": "University of Maryland",
+          "degree": "Doctor of Philosophy (ph.d.)",
+          "field_of_study": "Statistics",
+          "start_date": "1999-01",
+          "end_date": "2006"
+        },
+        {
+          "school": "Sogang University",
+          "degree": null,
+          "field_of_study": null,
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [
+        {
+          "language": "Korean",
+          "proficiency": null
+        }
+      ],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0032",
+      "name": "Jennifer Clayton",
+      "matched_profile_name": "Jennifer Clayton",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/jennifer-clayton-3638a147",
+      "past_employment": [
+        {
+          "company": "Old Dominion University",
+          "title": "Assistant Professor",
+          "major_contribution": null,
+          "start_date": "2009-01",
+          "end_date": "2010-01"
+        }
+      ],
+      "education": [
+        {
+          "school": "Rutgers University",
+          "degree": "Master of Education",
+          "field_of_study": "Educational Leadership and Administration, General",
+          "start_date": null,
+          "end_date": "2003"
+        },
+        {
+          "school": "James Madison University",
+          "degree": "Bachelor of Arts",
+          "field_of_study": "History, Secondary Education",
+          "start_date": null,
+          "end_date": null
+        },
+        {
+          "school": "Old Dominion University",
+          "degree": "PhD",
+          "field_of_study": "Educational Leadership",
+          "start_date": null,
+          "end_date": null
+        },
+        {
+          "school": "Salem High School",
+          "degree": null,
+          "field_of_study": null,
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0033",
+      "name": "Michael Corry",
+      "match_status": "no_match",
+      "match_confidence": null,
+      "linkedin_url": null,
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": null
+    },
+    {
+      "faculty_id": "gwu-0034",
+      "name": "Maria Cseh",
+      "match_status": "no_match",
+      "match_confidence": null,
+      "linkedin_url": null,
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": null
+    },
+    {
+      "faculty_id": "gwu-0035",
+      "name": "Herman Aguinis",
+      "matched_profile_name": "Herman Aguinis",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/hermanaguinis",
+      "past_employment": [
+        {
+          "company": "Academy of Management",
+          "title": "Immediate Past President",
+          "major_contribution": null,
+          "start_date": "2022-08",
+          "end_date": "2023-08"
+        },
+        {
+          "company": "Academy of Management",
+          "title": "President",
+          "major_contribution": null,
+          "start_date": "2021-08",
+          "end_date": "2022-08"
+        },
+        {
+          "company": "The George Washington University School of Business",
+          "title": "Chairperson Department of Management",
+          "major_contribution": null,
+          "start_date": "2019-07",
+          "end_date": "2022-08"
+        },
+        {
+          "company": "Academy of Management",
+          "title": "President Elect",
+          "major_contribution": null,
+          "start_date": "2020-08",
+          "end_date": "2021-08"
+        },
+        {
+          "company": "The George Washington University School of Business",
+          "title": "Director Master's in Human Resource Management",
+          "major_contribution": null,
+          "start_date": "2021-01",
+          "end_date": "2021-07"
+        },
+        {
+          "company": "The George Washington University - School of Business",
+          "title": "Chairperson Diversity Council",
+          "major_contribution": null,
+          "start_date": "2019",
+          "end_date": "2021"
+        },
+        {
+          "company": "Academy of Management",
+          "title": "Vice President and 2020 Virtual Conference Program Chair",
+          "major_contribution": null,
+          "start_date": "2019-08",
+          "end_date": "2020-08"
+        },
+        {
+          "company": "Academy of Management",
+          "title": "Program Chair Elect PDW Chair & Vice President Elect",
+          "major_contribution": "The Academy of Management Is the Preeminent Professional Association for Management and Organization Scholars. Our Worldwide Members Are Professors and ph.d. Students in Business Schools at Universities, Academics in Related Social Science and Other Fields, and Practitioners Who Value Knowledge Creation and Application. Founded in 1936, Our Global Community Today Is Nearly 20,000 Strong, Spanning More Than 120 Countries.",
+          "start_date": "2018-08",
+          "end_date": "2019-08"
+        },
+        {
+          "company": "Iberoamerican Academy of Management",
+          "title": "President",
+          "major_contribution": "The Iberoamerican Academy of Management Was Founded in 1997 and Is an Affiliate of the Academy of Management. Iberoamerica Is Defined Broadly to Include All of Latin America, Latino Populations in North America, and Spain/Portugal. Through Iam's Website and Mailing List, Iam Reaches About 3,000 Faculty and Doctoral Students. Iam Fosters the General Advancement of Knowledge in the Theory and Practice of Management Among Iberoamerican Scholars and/or Those Academics Interested in Iberoamerican Issues. Since 1998, the Iberoamerican Academy Has Organized Full-Day Professional Development Workshops During the Annual Meetings the Academy of Management. In Addition, Iam Organizes International Conferences That Attract Business School Faculty and Doctoral Students Interested in Iberoamerican Issues and Also Publishes the Journal Management Research.",
+          "start_date": "2013-12",
+          "end_date": "2016-08"
+        },
+        {
+          "company": "Indiana University - Kelley School of Business",
+          "title": "Professor of Organizational Behavior and Human Resource Management",
+          "major_contribution": null,
+          "start_date": "2009-07",
+          "end_date": "2016-06"
+        },
+        {
+          "company": "Indiana University - Kelley School of Business",
+          "title": "John F Mee Chair of Management",
+          "major_contribution": null,
+          "start_date": "2013-05",
+          "end_date": "2016-05"
+        },
+        {
+          "company": "Indiana University - Kelley School of Business",
+          "title": "Founding and Managing Director Institute for Global Organizational Effectiveness",
+          "major_contribution": null,
+          "start_date": "2010-05",
+          "end_date": "2016-05"
+        },
+        {
+          "company": "Organizational Research Methods",
+          "title": "Editor in Chief",
+          "major_contribution": "Organizational Research Methods (Orm), Peer-Reviewed and Published Quarterly, Brings Relevant Methodological Developments to a Wide Range of Researchers in Organizational and Management Studies and Promotes a More Effective Understanding of Current and New Methodologies and Their Application in Organizational Settings. Orm Is an Elite Scholarly Journal, Known for High-Quality, From the Qualitative and Quantitative Domains, Micro and Macro Perspectives.",
+          "start_date": "2005-01",
+          "end_date": "2008-01"
+        },
+        {
+          "company": "Academy of Management Research Methods Division",
+          "title": "Division Chair Elect Chair Past Chair and Recipient of Distinguished Career Award",
+          "major_contribution": null,
+          "start_date": "2002-01",
+          "end_date": "2005-01"
+        }
+      ],
+      "education": [
+        {
+          "school": "University at Albany",
+          "degree": "PhD",
+          "field_of_study": "Industrial and Organizational Psychology",
+          "start_date": "1989",
+          "end_date": "1993"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [
+        {
+          "language": "English",
+          "proficiency": "native"
+        },
+        {
+          "language": "French",
+          "proficiency": "fluent"
+        },
+        {
+          "language": "German",
+          "proficiency": "basic"
+        },
+        {
+          "language": "Italian",
+          "proficiency": "intermediate"
+        },
+        {
+          "language": "Portuguese",
+          "proficiency": "intermediate"
+        },
+        {
+          "language": "Spanish",
+          "proficiency": "native"
+        }
+      ],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0036",
+      "name": "Senay Agca",
+      "matched_profile_name": "Senay Agca",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/senay-agca-ba2b432",
+      "past_employment": [
+        {
+          "company": "The George Washington University School of Business",
+          "title": "Chief Diversity Officer and Chair of Dean's Diversity Council",
+          "major_contribution": null,
+          "start_date": "2022-01",
+          "end_date": "2025-07"
+        },
+        {
+          "company": "The George Washington University School of Business",
+          "title": "Professor of Finance",
+          "major_contribution": null,
+          "start_date": "2002-08",
+          "end_date": "2024-06"
+        },
+        {
+          "company": "The University of Chicago",
+          "title": "Visiting Professor",
+          "major_contribution": null,
+          "start_date": "2023-11",
+          "end_date": "2023-12"
+        },
+        {
+          "company": "Georgetown University",
+          "title": "Visiting Professor",
+          "major_contribution": null,
+          "start_date": "2023-09",
+          "end_date": "2023-10"
+        },
+        {
+          "company": "International Monetary Fund",
+          "title": "Visiting Scholar",
+          "major_contribution": "Various Periods",
+          "start_date": "2002-06",
+          "end_date": "2023-10"
+        },
+        {
+          "company": "National Science Foundation",
+          "title": "Economics Program Director",
+          "major_contribution": null,
+          "start_date": "2018-09",
+          "end_date": "2021-09"
+        },
+        {
+          "company": "Sciences Po",
+          "title": "Visiting Professor",
+          "major_contribution": null,
+          "start_date": "2015-10",
+          "end_date": "2015-12"
+        },
+        {
+          "company": "Sciences Po",
+          "title": "Visiting Professor",
+          "major_contribution": null,
+          "start_date": "2014-10",
+          "end_date": "2014-12"
+        }
+      ],
+      "education": [
+        {
+          "school": "Orta Doğu Teknik Üniversitesi / Middle East Technical University",
+          "degree": "Bsc. In Industrial Engineering",
+          "field_of_study": "MBA",
+          "start_date": null,
+          "end_date": null
+        },
+        {
+          "school": "Virginia Tech",
+          "degree": "ph.d.",
+          "field_of_study": "Finance",
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0037",
+      "name": "Meghana Ayyagari",
+      "matched_profile_name": "Meghana Ayyagari",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/meghana-ayyagari-375016a2",
+      "past_employment": [
+        {
+          "company": "George Washington University",
+          "title": "Assistant Professor",
+          "major_contribution": null,
+          "start_date": "2004-08",
+          "end_date": "2010-07"
+        }
+      ],
+      "education": [
+        {
+          "school": "Bangalore University",
+          "degree": "Bachelor of Engineering (b.e.)",
+          "field_of_study": "Electronics and Communication Engineering",
+          "start_date": "1993",
+          "end_date": "1997"
+        },
+        {
+          "school": "University of Maryland College Park",
+          "degree": "Doctor of Philosophy (ph.d.)",
+          "field_of_study": "Finance",
+          "start_date": null,
+          "end_date": null
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    },
+    {
+      "faculty_id": "gwu-0038",
+      "name": "Shahrokh Ahmadi",
+      "match_status": "no_match",
+      "match_confidence": null,
+      "linkedin_url": null,
+      "past_employment": [],
+      "education": [],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": null
+    },
+    {
+      "faculty_id": "gwu-0039",
+      "name": "Amir Aslani",
+      "matched_profile_name": "Amir Aslani",
+      "match_status": "matched",
+      "match_confidence": "high",
+      "match_type": "exact",
+      "linkedin_url": "https://www.linkedin.com/in/dr-amir-aslani-a4378530",
+      "past_employment": [
+        {
+          "company": "The George Washington University",
+          "title": "Assistant Professor of Electrical and Computer Engineering",
+          "major_contribution": null,
+          "start_date": "2018-08",
+          "end_date": "2024-08"
+        },
+        {
+          "company": "The George Washington University",
+          "title": "Rf Engineer/Wireless Communications and Networking Electromagnetics Nanotechnology",
+          "major_contribution": null,
+          "start_date": "2008-09",
+          "end_date": "2018-08"
+        },
+        {
+          "company": "National Institute of Standards and Technology",
+          "title": "Research Associate",
+          "major_contribution": "Worked on Personal Alarm Safety System (Pass Devices) for Firefighters & First Responders. Abstract: In This Project Radio Frequency Transmission of Wireless Pass Devices in an Open Environment Were Tested. The Results Were Compared to the Theoretical Two-Ray Propagation Model. Experiments Were Expanded to a Commercial Building Corridor to Observe How This Transmission Is Affected by Other Factors Such as Building Penetration, Material, Geometry, Etc. Finally Data Were Collected on Pass Transmission in a Variety of Corridor Propagation Environments to Characterize the Performance of the Radio Part of Current Wireless Pass Systems, and to Decide Which Operational Parameters Will Ensure the Device to Work in a Robust and Reliable Fashion.",
+          "start_date": "2007-05",
+          "end_date": "2007-08"
+        }
+      ],
+      "education": [
+        {
+          "school": "The George Washington University",
+          "degree": "Doctor of Philosophy (Phd)",
+          "field_of_study": "Electrical Engineering - Electromagnetics and Nanotechnology",
+          "start_date": null,
+          "end_date": "2016"
+        },
+        {
+          "school": "George Mason University",
+          "degree": "Master of Science (Ms) - Electrical and Computer Engineering",
+          "field_of_study": "Wireless Communication and Networking",
+          "start_date": null,
+          "end_date": "2012"
+        },
+        {
+          "school": "The George Washington University",
+          "degree": "Bachelor of Science - Bs",
+          "field_of_study": "Electrical and Computer Engineering",
+          "start_date": null,
+          "end_date": "2008"
+        }
+      ],
+      "licenses": [],
+      "causes": [],
+      "languages": [],
+      "source": {
+        "provider": "datalegion",
+        "profile_retrieved_at": "2026-12-10",
+        "match_metadata": {
+          "matched_on": [
+            "first_name",
+            "last_name",
+            "company_name"
+          ],
+          "match_type": "exact",
+          "match_confidence": "high"
+        }
+      }
+    }
+  ]
+}
