@@ -5,7 +5,7 @@ Published as a separate, non-production route at `/test-build/`.
 ## Included
 - 49 current faculty starter records
 - Public professional-profile candidate matches with confidence labels
-- Official GW biography enrichment for 29 faculty records
+- Official GW biography enrichment for 39 faculty records
 - Search and filters for past employment, education/alma mater, licenses/certifications, publicly documented interests/service, and languages
 - Field-level source type labels and data-quality notes
 
