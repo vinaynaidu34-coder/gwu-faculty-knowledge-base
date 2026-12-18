@@ -6520,7 +6520,8 @@
       "data_notes": [
         "LinkedIn employment dates and role descriptions are retained as profile-sourced candidate data; they are not independently verified against every employer.",
         "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist.",
-        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location.",
+        "Additional education entries from the matched LinkedIn profile are separately labelled as candidate profile data."
       ]
     },
     {
