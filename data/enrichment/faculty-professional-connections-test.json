@@ -6430,22 +6430,22 @@
           "school": "The Johns Hopkins University",
           "degree": "M.S., Environmental Engineering",
           "field_of_study": null,
-          "source_type": "official_gw_biography",
-          "verification": "official_source"
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
         },
         {
           "school": "Golden Gate University",
           "degree": "M.B.A., Management",
           "field_of_study": null,
-          "source_type": "official_gw_biography",
-          "verification": "official_source"
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
         },
         {
           "school": "United States Military Academy, West Point",
           "degree": "B.S., Engineering",
           "field_of_study": null,
-          "source_type": "official_gw_biography",
-          "verification": "official_source"
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
         }
       ],
       "licenses_and_certifications": [],
