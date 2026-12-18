@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0-test",
-  "generated_at": "2026-12-10",
-  "purpose": "Non-production test build for faculty professional connections and discovery",
+  "generated_at": "2026-12-18",
+  "purpose": "Non-production test build for faculty professional connections and discovery; records are added in source-reviewed batches.",
   "coverage": {
-    "faculty_records": 39,
-    "linkedin_candidate_matches": 31,
-    "official_biographies": 29,
-    "records_with_credentials": 2,
-    "records_with_public_service_or_interest_terms": 29,
-    "records_with_languages": 9
+    "faculty_records": 49,
+    "linkedin_candidate_matches": 33,
+    "official_biographies": 39,
+    "records_with_credentials": 3,
+    "records_with_public_service_or_interest_terms": 39,
+    "records_with_languages": 10
   },
   "policy": {
     "source_priority": "Official GW biographies and CVs are authoritative for institutional facts; public professional profile enrichment is supplementary and remains confidence-labelled.",
@@ -5651,6 +5651,1221 @@
         "No license/certification record found in the sources collected for this test; this is not evidence that none exist.",
         "No language information returned in collected sources; do not infer languages from names, nationality or location."
       ]
+    },
+    {
+      "faculty_id": "gwu-0040",
+      "name": "Adam Aviv",
+      "current_title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": "Computer Science",
+      "linkedin": {
+        "url": null,
+        "matched_profile_name": null,
+        "status": "no_match",
+        "confidence": null,
+        "match_type": null
+      },
+      "past_employment": [],
+      "education": [
+        {
+          "school": "University of Pennsylvania",
+          "degree": "Ph.D., Computer and Information Science",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "University of Pennsylvania",
+          "degree": "M.S.E., Computer and Information Systems",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "Columbia University",
+          "degree": "B.S.E., Computer Science",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [],
+      "public_interests_and_service": [
+        {
+          "label": "Usable security and privacy",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Computer security",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Mobile authentication and security",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Network security",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Applied cryptography",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [],
+      "sources": [
+        {
+          "url": "https://engineering.gwu.edu/adam-aviv",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "The official page header lists Professor while the biography text describes him as an Associate Professor; title retained from the current directory page header and discrepancy noted.",
+        "No sufficiently attributable LinkedIn profile candidate was identified in this batch search; no LinkedIn fields have been inferred.",
+        "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist.",
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+      ]
+    },
+    {
+      "faculty_id": "gwu-0041",
+      "name": "Sameh S. Badie",
+      "current_title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": "Civil and Environmental Engineering",
+      "linkedin": {
+        "url": null,
+        "matched_profile_name": null,
+        "status": "no_match",
+        "confidence": null,
+        "match_type": null
+      },
+      "past_employment": [],
+      "education": [
+        {
+          "school": "Ain Shams University",
+          "degree": "B.S., 1983",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "Ain Shams University",
+          "degree": "M.S., 1989",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "University of Nebraska–Lincoln",
+          "degree": "Ph.D., 1997",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [],
+      "public_interests_and_service": [
+        {
+          "label": "Reinforced and prestressed concrete structures",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Bridge engineering",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Precast concrete bridge deck systems",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Structural testing and experimental investigation",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [],
+      "sources": [
+        {
+          "url": "https://engineering.gwu.edu/sameh-badie",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "No sufficiently attributable LinkedIn profile candidate was identified in this batch search; no LinkedIn fields have been inferred.",
+        "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist.",
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+      ]
+    },
+    {
+      "faculty_id": "gwu-0042",
+      "name": "Elias Balaras",
+      "current_title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": "Mechanical and Aerospace Engineering",
+      "linkedin": {
+        "url": null,
+        "matched_profile_name": null,
+        "status": "no_match",
+        "confidence": null,
+        "match_type": null
+      },
+      "past_employment": [],
+      "education": [
+        {
+          "school": "École Polytechnique Fédérale de Lausanne (EPFL)",
+          "degree": "Ph.D., 1995",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [],
+      "public_interests_and_service": [
+        {
+          "label": "Computational physics and fluid mechanics",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Large-eddy and direct numerical simulations",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Fluid-structure interactions",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Biological fluid dynamics",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Biomedical engineering",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "High-performance computing",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [],
+      "sources": [
+        {
+          "url": "https://engineering.gwu.edu/elias-balaras",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "No sufficiently attributable LinkedIn profile candidate was identified in this batch search; no LinkedIn fields have been inferred.",
+        "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist.",
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+      ]
+    },
+    {
+      "faculty_id": "gwu-0043",
+      "name": "Lorena A. Barba",
+      "current_title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": "Mechanical and Aerospace Engineering",
+      "linkedin": {
+        "url": null,
+        "matched_profile_name": null,
+        "status": "no_match",
+        "confidence": null,
+        "match_type": null
+      },
+      "past_employment": [
+        {
+          "company": "Boston University",
+          "title": "Assistant Professor of Mechanical Engineering",
+          "start_date": "2008",
+          "end_date": "2013",
+          "major_contribution": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "company": "University of Bristol",
+          "title": "Lecturer / Senior Lecturer of Applied Mathematics",
+          "start_date": "2004",
+          "end_date": "2008",
+          "major_contribution": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "education": [
+        {
+          "school": "California Institute of Technology",
+          "degree": "Ph.D., Aeronautics",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "California Institute of Technology",
+          "degree": "M.S., Aeronautics",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "Universidad Técnica Federico Santa María, Chile",
+          "degree": "B.S. and P.Eng., Mechanical Engineering",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [
+        {
+          "name": "Professional Engineer (P.Eng.)",
+          "issuer": "Not specified in GW biography",
+          "details": "Professional engineering designation stated in official GW biography; jurisdiction/licence number not supplied."
+        }
+      ],
+      "public_interests_and_service": [
+        {
+          "label": "Computational science and engineering",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Computational fluid dynamics",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Applied mathematics",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "High-performance computing",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Biomolecular physics",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Protein electrostatics",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [],
+      "sources": [
+        {
+          "url": "https://engineering.gwu.edu/lorena-barba",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "Awards and honors listed in the official biography are not treated as licenses or certifications.",
+        "No sufficiently attributable LinkedIn profile candidate was identified in this batch search; no LinkedIn fields have been inferred.",
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+      ]
+    },
+    {
+      "faculty_id": "gwu-0044",
+      "name": "Joseph Barbera",
+      "current_title": "Associate Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": "Engineering Management and Systems Engineering",
+      "linkedin": {
+        "url": null,
+        "matched_profile_name": null,
+        "status": "no_match",
+        "confidence": null,
+        "match_type": null
+      },
+      "past_employment": [],
+      "education": [
+        {
+          "school": "University of Pittsburgh School of Medicine",
+          "degree": "M.D.",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [],
+      "public_interests_and_service": [
+        {
+          "label": "Emergency management",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Risk management",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Business continuity",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Disaster management",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Hazard risk assessment",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Public health hazard risk reduction",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Healthcare emergency management",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [],
+      "sources": [
+        {
+          "url": "https://engineering.gwu.edu/joseph-barbera",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "No sufficiently attributable LinkedIn profile candidate was identified in this batch search; no LinkedIn fields have been inferred.",
+        "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist.",
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+      ]
+    },
+    {
+      "faculty_id": "gwu-0045",
+      "name": "Philippe Bardet",
+      "current_title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": "Mechanical and Aerospace Engineering",
+      "linkedin": {
+        "url": null,
+        "matched_profile_name": null,
+        "status": "no_match",
+        "confidence": null,
+        "match_type": null
+      },
+      "past_employment": [],
+      "education": [
+        {
+          "school": "University of California, Berkeley",
+          "degree": "Ph.D.",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [],
+      "public_interests_and_service": [
+        {
+          "label": "Experimental fluid mechanics",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Nuclear thermal hydraulics",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Laser-based diagnostics",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Multiphase flows",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Fluid-structure interaction",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Gas transfer in aquatic environments",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Environmental plume dispersal",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [],
+      "sources": [
+        {
+          "url": "https://engineering.gwu.edu/philippe-bardet",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "Professional societies listed in the GW biography are not treated as licenses or certifications.",
+        "No sufficiently attributable LinkedIn profile candidate was identified in this batch search; no LinkedIn fields have been inferred.",
+        "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist.",
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+      ]
+    },
+    {
+      "faculty_id": "gwu-0046",
+      "name": "David Broniatowski",
+      "current_title": "Professor; Deputy Director, NIST-NSF TRAILS Institute; Research Director, GW Trustworthy AI Initiative",
+      "school": "School of Engineering and Applied Science",
+      "department": "Engineering Management and Systems Engineering",
+      "linkedin": {
+        "url": null,
+        "matched_profile_name": null,
+        "status": "no_match",
+        "confidence": null,
+        "match_type": null
+      },
+      "past_employment": [],
+      "education": [
+        {
+          "school": "Massachusetts Institute of Technology",
+          "degree": "Ph.D.",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [],
+      "public_interests_and_service": [
+        {
+          "label": "Trustworthy AI",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "AI and society",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Information integrity and misinformation",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Public health communication",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Platform governance",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Behavioral science",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Sociotechnical systems",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Explainable and interpretable AI",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [],
+      "sources": [
+        {
+          "url": "https://engineering.gwu.edu/david-broniatowski",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "No sufficiently attributable LinkedIn profile candidate was identified in this batch search; no LinkedIn fields have been inferred.",
+        "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist.",
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+      ]
+    },
+    {
+      "faculty_id": "gwu-0047",
+      "name": "Jonathan P. Deason",
+      "current_title": "Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": "Engineering Management and Systems Engineering",
+      "linkedin": {
+        "url": "https://www.linkedin.com/in/jonathandeason",
+        "matched_profile_name": "Jonathan P Deason",
+        "status": "matched",
+        "confidence": "high",
+        "match_type": "exact"
+      },
+      "past_employment": [
+        {
+          "company": "The George Washington University",
+          "title": "Professor; Executive Director, Environmental and Energy Management Institute",
+          "start_date": "1996-09",
+          "end_date": null,
+          "major_contribution": "Directs academic, research and service activities of the environmental and energy management program and university-wide institute.",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "U.S. Army Corps of Engineers",
+          "title": "Chief of Staff",
+          "start_date": "1994-06",
+          "end_date": "2000-06",
+          "major_contribution": null,
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "American Road & Transportation Builders Association",
+          "title": "Vice President, Environmental Affairs",
+          "start_date": "1994-01",
+          "end_date": "1996-01",
+          "major_contribution": "Worked to improve environmental performance of the U.S. transportation construction industry.",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "U.S. Army Corps of Engineers",
+          "title": "Director, Natural Disaster Response Program",
+          "start_date": "1990-10",
+          "end_date": "1994-10",
+          "major_contribution": null,
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "U.S. Department of the Interior",
+          "title": "Director, Office of Environmental Policy and Compliance",
+          "start_date": "1989-01",
+          "end_date": "1994-01",
+          "major_contribution": "Managed nine regional offices and seven staff divisions; oversaw environmental compliance across Interior operations.",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "U.S. Department of the Interior",
+          "title": "Manager, National Irrigation Water Quality Program",
+          "start_date": "1986-01",
+          "end_date": "1989-01",
+          "major_contribution": "Directed a multidisciplinary team addressing irrigation-induced contamination across western states.",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "Office of the Assistant Secretary of the Army for Civil Works",
+          "title": "Special Assistant for Water Resources",
+          "start_date": "1983-10",
+          "end_date": "1986-10",
+          "major_contribution": "Advised on water resources and helped manage the U.S. Army Corps of Engineers.",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "U.S. Department of the Interior",
+          "title": "Senior Policy Advisor, Office of Water Policy",
+          "start_date": "1982-05",
+          "end_date": "1983-10",
+          "major_contribution": "Advised senior officials on national water-resource and environmental policy.",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "U.S. Bureau of Indian Affairs",
+          "title": "Chief, Water Resources Development",
+          "start_date": "1978-03",
+          "end_date": "1982-05",
+          "major_contribution": "Directed construction and operations for irrigation and hydropower projects.",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Virginia",
+          "degree": "Ph.D., Environmental Systems",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "The Johns Hopkins University",
+          "degree": "M.S., Environmental Engineering",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "Golden Gate University",
+          "degree": "M.B.A., Management",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "United States Military Academy, West Point",
+          "degree": "B.S., Engineering",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [],
+      "public_interests_and_service": [
+        {
+          "label": "Environmental and energy management",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Net-zero water and energy",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Renewable energy transition",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Environmental policy and compliance",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Water resources",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Disaster response",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [],
+      "sources": [
+        {
+          "url": "https://www.linkedin.com/in/jonathandeason",
+          "publisher": "LinkedIn public professional profile via Firecrawl extraction",
+          "source_type": "professional_profile",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "candidate identity",
+            "employment",
+            "education",
+            "languages"
+          ],
+          "confidence": "high"
+        },
+        {
+          "url": "https://engineering.gwu.edu/jonathan-deason",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "LinkedIn employment dates and role descriptions are retained as profile-sourced candidate data; they are not independently verified against every employer.",
+        "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist.",
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+      ]
+    },
+    {
+      "faculty_id": "gwu-0048",
+      "name": "Payman Dehghanian",
+      "current_title": "Associate Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": "Electrical and Computer Engineering",
+      "linkedin": {
+        "url": "https://www.linkedin.com/in/payman-dehghanian",
+        "matched_profile_name": "Payman Dehghanian",
+        "status": "matched",
+        "confidence": "high",
+        "match_type": "exact"
+      },
+      "past_employment": [
+        {
+          "company": "The George Washington University – School of Engineering and Applied Science",
+          "title": "Associate Professor",
+          "start_date": "2023-08",
+          "end_date": null,
+          "major_contribution": null,
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "The George Washington University – School of Engineering and Applied Science",
+          "title": "Assistant Professor",
+          "start_date": "2018-01",
+          "end_date": "2023-08",
+          "major_contribution": null,
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "The George Washington University – School of Engineering and Applied Science",
+          "title": "Research Associate",
+          "start_date": "2017-10",
+          "end_date": "2017-12",
+          "major_contribution": null,
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "Texas A&M University",
+          "title": "Research Assistant and Ph.D. Candidate",
+          "start_date": "2012-09",
+          "end_date": "2017-09",
+          "major_contribution": null,
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "company": "Sharif University of Technology",
+          "title": "Research Assistant",
+          "start_date": "2011-12",
+          "end_date": "2012-08",
+          "major_contribution": "Department of Electrical and Computer Engineering.",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        }
+      ],
+      "education": [
+        {
+          "school": "University of Tehran",
+          "degree": "B.Sc., Electrical Engineering, 2009",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "Sharif University of Technology",
+          "degree": "M.Sc., Power Systems Engineering, 2011",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "Texas A&M University",
+          "degree": "Ph.D., Electrical Power and Energy Systems Engineering, 2017",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [],
+      "public_interests_and_service": [
+        {
+          "label": "Power systems engineering",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Power-system reliability and resilience",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Asset management",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Smart grids",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Electrical cybersecurity",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Renewable energy integration",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Power-system protection and control",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [
+        {
+          "language": "English",
+          "proficiency": "fluent",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        },
+        {
+          "language": "Persian",
+          "proficiency": "native",
+          "source_type": "professional_profile",
+          "verification": "candidate_profile_match"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.linkedin.com/in/payman-dehghanian",
+          "publisher": "LinkedIn public professional profile via Firecrawl extraction",
+          "source_type": "professional_profile",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "candidate identity",
+            "employment",
+            "education",
+            "languages"
+          ],
+          "confidence": "high"
+        },
+        {
+          "url": "https://engineering.gwu.edu/payman-dehghanian",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "LinkedIn biography describes the faculty member as an Assistant Professor, while the current GW faculty page and LinkedIn employment history show promotion to Associate Professor; current title follows GW's current faculty page.",
+        "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist."
+      ]
+    },
+    {
+      "faculty_id": "gwu-0049",
+      "name": "Alyssa DeSimone",
+      "current_title": "Assistant Professor",
+      "school": "School of Engineering and Applied Science",
+      "department": "Civil and Environmental Engineering",
+      "linkedin": {
+        "url": null,
+        "matched_profile_name": null,
+        "status": "no_match",
+        "confidence": null,
+        "match_type": null
+      },
+      "past_employment": [],
+      "education": [
+        {
+          "school": "University of Michigan–Ann Arbor",
+          "degree": "Ph.D., Structural Engineering, 2021",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "University of Michigan–Ann Arbor",
+          "degree": "M.S., Structural Engineering, 2018",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "school": "The College of New Jersey",
+          "degree": "B.S., Civil Engineering, 2016",
+          "field_of_study": null,
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "licenses_and_certifications": [],
+      "public_interests_and_service": [
+        {
+          "label": "Engineering education",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Student-centered learning",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Active learning and engagement",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Structural hazard modeling",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Computational structural fire modeling",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        },
+        {
+          "label": "Structural fire safety",
+          "kind": "publicly_documented_research_or_professional_interest",
+          "source_type": "official_gw_biography",
+          "verification": "official_source"
+        }
+      ],
+      "languages": [],
+      "sources": [
+        {
+          "url": "https://engineering.gwu.edu/alyssa-desimone",
+          "publisher": "The George Washington University",
+          "source_type": "official_institutional_biography",
+          "retrieved_at": "2026-12-18",
+          "supports": [
+            "current faculty title",
+            "department",
+            "education",
+            "employment where stated",
+            "research and professional interests",
+            "credentials where stated"
+          ]
+        }
+      ],
+      "data_notes": [
+        "No sufficiently attributable LinkedIn profile candidate was identified in this batch search; no LinkedIn fields have been inferred.",
+        "No licenses or certifications were identified in the collected official biography or profile sources; this does not establish that none exist.",
+        "No language information was identified in the collected sources; languages are not inferred from name, nationality or location."
+      ]
+    }
+  ],
+  "batch_history": [
+    {
+      "batch": "SEAS batch 01",
+      "released_at": "2026-12-18",
+      "added_records": [
+        {
+          "faculty_id": "gwu-0040",
+          "name": "Adam Aviv",
+          "official_source": "https://engineering.gwu.edu/adam-aviv",
+          "linkedin_status": "not_found_in_batch_search"
+        },
+        {
+          "faculty_id": "gwu-0041",
+          "name": "Sameh S. Badie",
+          "official_source": "https://engineering.gwu.edu/sameh-badie",
+          "linkedin_status": "not_found_in_batch_search"
+        },
+        {
+          "faculty_id": "gwu-0042",
+          "name": "Elias Balaras",
+          "official_source": "https://engineering.gwu.edu/elias-balaras",
+          "linkedin_status": "not_found_in_batch_search"
+        },
+        {
+          "faculty_id": "gwu-0043",
+          "name": "Lorena A. Barba",
+          "official_source": "https://engineering.gwu.edu/lorena-barba",
+          "linkedin_status": "not_found_in_batch_search"
+        },
+        {
+          "faculty_id": "gwu-0044",
+          "name": "Joseph Barbera",
+          "official_source": "https://engineering.gwu.edu/joseph-barbera",
+          "linkedin_status": "not_found_in_batch_search"
+        },
+        {
+          "faculty_id": "gwu-0045",
+          "name": "Philippe Bardet",
+          "official_source": "https://engineering.gwu.edu/philippe-bardet",
+          "linkedin_status": "not_found_in_batch_search"
+        },
+        {
+          "faculty_id": "gwu-0046",
+          "name": "David Broniatowski",
+          "official_source": "https://engineering.gwu.edu/david-broniatowski",
+          "linkedin_status": "not_found_in_batch_search"
+        },
+        {
+          "faculty_id": "gwu-0047",
+          "name": "Jonathan P. Deason",
+          "official_source": "https://engineering.gwu.edu/jonathan-deason",
+          "linkedin_status": "matched_high_confidence"
+        },
+        {
+          "faculty_id": "gwu-0048",
+          "name": "Payman Dehghanian",
+          "official_source": "https://engineering.gwu.edu/payman-dehghanian",
+          "linkedin_status": "matched_high_confidence"
+        },
+        {
+          "faculty_id": "gwu-0049",
+          "name": "Alyssa DeSimone",
+          "official_source": "https://engineering.gwu.edu/alyssa-desimone",
+          "linkedin_status": "not_found_in_batch_search"
+        }
+      ],
+      "method": "Official GW faculty profile review; LinkedIn profile scraping only where identity aligned with faculty identity and institution."
     }
   ]
 }
